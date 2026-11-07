@@ -1,0 +1,848 @@
+Date,IOC_Type,IOC,Description
+2026-11-01,domain,acrossplatforms.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,alienarboretum.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,ancientglow.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,ancienttreecode.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,anothertimeline.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,betonshecan.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,birdsatthetable.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,birdsongandbreakfast.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,birdsrememberkindness.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,breakfastforbirds.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,built2prove.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,choosecompassion.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,chooseintegrity.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,coffeeafterdream.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,coffeeandcoincidence.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,coffeeanddreams.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,coffeechatstories.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,cookie.this,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,countryfolkstory.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,curiousmoments.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dailyaha.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dailybirdvisits.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dailybreadtale.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,doubtfuelsher.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,doubtheragain.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamandcoffee.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamanddiscovery.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamcoffee.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamencounter.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamingofyou.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamsmeetagain.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,dreamtogether.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,earthboundeden.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,empathybeforejudgment.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,empathyisnotanexperiment.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,enchantedwoodland.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,erodeddreams.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,everydaynoticing.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,eyesopeneveryday.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,fairplayfirst.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,farmerforhire.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,feederfriends.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,fencefixer.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,forestveil.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,freshperspective.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,friendshipandaccountability.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,gonewiththetide.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,hiddenamongtrees.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,hiddenstarpath.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,honestwins.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,humblehomestead.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,lasttrainlove.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,lastwavelegacy.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,learnwithoutwounding.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,littleobservations.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,littleplotlife.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,lookagain.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,lookcloser.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,luminousgrove.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,meetovercoffee.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,missedconnection.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,moonlitpathways.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,nightforestways.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,nothingtoprove.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,noticedtoday.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,noticetheordinary.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,noticingsmallthings.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,oldfriendcoffee.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,oldpeasantlife.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,oppositetrains.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,orbitingvisitors.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,organizationname.tld,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,othertrack.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,parallelplatform.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,peasanttales.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,playfairly.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,primitivecover.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,proveherpoint.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,proveitanyway.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,racismisneveralesson.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,reconnectovercoffee.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,rusticoldcouple.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,sandcastlefade.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,sandcastleremains.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,sandcastlesurrender.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,secretcanopy.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,shecanandwill.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,sheprovesyouwrong.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,shesgotnothingtoprove.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,simplecountrydays.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,smallwondersdaily.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,soultrailwood.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,starlitforest.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,stationofus.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,strangetiming.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thecoffeeinvitation.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thecostofsilence.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thecuriousdaily.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thecuriousdream.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thecuriousmoment.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thehardworkingpair.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thehiddenwood.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thekindbirdfeeder.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thelastlanding.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,themorningfeed.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,theobservantlife.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,theobservantmind.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,theoldcouple.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,theuncomfortabletruth.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,theunexpecteddream.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,thingsijustnoticed.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,tidaltakeover.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,tidetookit.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,timinganddreams.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,todayinnoticing.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,todayinoticed.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,twotrainsapart.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,understandingthroughkindness.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,unexpectedreunion.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,universeofus.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,vanishingsandcastle.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,walkinmichaelsworld.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,wanderinggrove.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,wandersoul.sbs,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,watchingthefeeders.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,wavesofchange.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,welcomefeatheredfriends.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,domain,wonderfulnoticing.surf,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,email address,alone@alone.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,email address,hatch@hatch.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,email address,hr-memo@mailvertex.net,phishing/malware campaign using geofencing
+2026-11-01,email address,info@48yu8b.mauries.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@8gl1zl.2128888.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@cjlwr8.mauries.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@conwfz.dz969.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@i9dtao.thetradie.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@o43zhu.thetradie.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@q4f43j.2128888.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@yo3nha.dz969.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@ywb28d.mauries.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,info@zcwf49.dz969.net,phishing/malware campaign using headers fencing
+2026-11-01,email address,member@surveymonkeyuser.com,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,email address,plead@plead.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,email address,score@score.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,email address,shows@shows.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,email address,state@state.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,email address,taxes@taxes.dglianpu.com,phishing/malware campaign using geofencing
+2026-11-01,hash,feb455386f9d21761813377381c761b7f385fd768accef7ed383e2e1579efb74,phishing/malware campaign using geofencing
+2026-11-01,url,http://4d8a1f5b.100cn.net/901b507c,phishing/malware campaign using headers fencing
+2026-11-01,url,https://00445c28.100cn.net/0355f65d,phishing/malware campaign using headers fencing
+2026-11-01,url,https://009618d9.100cn.net/4ca5001a,phishing/malware campaign using headers fencing
+2026-11-01,url,https://00d79e54.100cn.net/6b91035a,phishing/malware campaign using headers fencing
+2026-11-01,url,https://00e93329.100cn.net/b92763d0,phishing/malware campaign using headers fencing
+2026-11-01,url,https://00e9b8ab.100cn.net/3e6dfcb3,phishing/malware campaign using headers fencing
+2026-11-01,url,https://012f400b.100cn.net/a12bd5f7,phishing/malware campaign using headers fencing
+2026-11-01,url,https://01707c92.100cn.net/fa55eccb,phishing/malware campaign using headers fencing
+2026-11-01,url,https://01760c7d.100cn.net/7136f4c6,phishing/malware campaign using headers fencing
+2026-11-01,url,https://018fbf24.100cn.net/7495586b,phishing/malware campaign using headers fencing
+2026-11-01,url,https://01da0adb.100cn.net/c501d957,phishing/malware campaign using headers fencing
+2026-11-01,url,https://01f638aa.100cn.net/d449db70,phishing/malware campaign using headers fencing
+2026-11-01,url,https://02001447.100cn.net/1c67d854,phishing/malware campaign using headers fencing
+2026-11-01,url,https://0275e05c.100cn.net/1107dc9b,phishing/malware campaign using headers fencing
+2026-11-01,url,https://02c2d9c4.100cn.net/fc54b7c0,phishing/malware campaign using headers fencing
+2026-11-01,url,https://0374ef3a.100cn.net/55e6f9a1,phishing/malware campaign using headers fencing
+2026-11-01,url,https://038bbc2e.100cn.net/c53dce4b,phishing/malware campaign using headers fencing
+2026-11-01,url,https://49b680.23win05.site/,phishing/malware campaign using headers fencing
+2026-11-01,url,https://api.xcloudpulse-api.com/api/capture/start,phishing/malware campaign using geofencing
+2026-11-01,url,https://bjzhuoqi.com/auth/callback/nsjhx,phishing/malware campaign using geofencing
+2026-11-01,url,https://citrix-fileshare.com/api/hotshoot/content/serve?t=1b1e98431661302b396b7e74f850fa73ea1b5f6d9872d341&h=[redacted,phishing/malware campaign using geofencing
+2026-11-01,url,https://dglianpu.com/subscribe/confirm/nmmrj,phishing/malware campaign using geofencing
+2026-11-01,url,https://fawv83apk.galanzmotzjp.com/cgapk/e-tax%E5%9B%BD%E7%A8%8E,phishing/malware campaign using geofencing
+2026-11-01,url,https://ghgnews.com/oauth/authorize/ahbzjs,phishing/malware campaign using geofencing
+2026-11-01,url,https://hcyzcr.com/survey/start/ryiip,phishing/malware campaign using geofencing
+2026-11-01,url,https://iqcinc.com/subscribe/confirm/effnth,phishing/malware campaign using geofencing
+2026-11-01,url,https://jnhgsy.com/subscribe/confirm/rnvvq,phishing/malware campaign using geofencing
+2026-11-01,url,https://n.wplit.net/implication/new_implication/5FT2C/EB5QTI.html,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,url,https://ogajiro.com/oauth/authorize/brajzv,phishing/malware campaign using geofencing
+2026-11-01,url,https://peilinshic-jp.com/,phishing/malware campaign using geofencing
+2026-11-01,url,https://rtetre.starlitforest.sbs/bOsKG/,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,url,https://suivbzy.com/read/djDgBogs,phishing/malware campaign using geofencing
+2026-11-01,url,https://szairs.com/subscribe/confirm/hykqrz,phishing/malware campaign using geofencing
+2026-11-01,url,https://tidyferry-e8cd-1497982805.cos.na-siliconvalley.myqcloud.com/bootstrap.min.js,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,url,https://tidyferry.sandcastlesurrender.surf/google.php,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-01,url,https://tidyferry.sandcastlesurrender.surf/panel/?api&visit,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-11-02,domain,aexshorthodod.0sz6ns.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthogod.eg9ceu.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthojod.jk301o.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthokod.5yjfdf.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshortholod.ni4s8u.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.0xqvmw.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.4c0nyo.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.9zy6p8.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.sm0hyy.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.w287qb.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.wxi5xd.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoo26d.xzm3ec.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthooid.bffqy9.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoord.5om59q.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthosod.d5435z.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthotod.ay4p28.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthouod.z29x5o.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthowod.bs8i0n.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,aexshorthoyod.7kflby.info,phishing/malware campaign using headers fencing
+2026-11-02,domain,executioncontext.sessionstate.languagemode,action1 malware distribution via vbs
+2026-11-02,domain,ftp.hhautoinvestment.co.tz,donut loader malware distribution via wmi
+2026-11-02,domain,ftp.hhautoinvestment.co.tz,agenttesla malware distribution via ta0011 command and control
+2026-11-02,domain,ftp.hhautoinvestment.co.tz,agenttesla malware distribution via javascript
+2026-11-02,domain,nh-livid.vercel.app,action1 malware distribution via vbs
+2026-11-02,domain,organizationname.tld,phishing/malware campaign using social engineering
+2026-11-02,domain,up-theta-rose.vercel.app,action1 malware distribution via vbs
+2026-11-02,domain,user.name,phishing/malware campaign using social engineering
+2026-11-02,domain,vineciro.top,phishing/malware campaign using social engineering
+2026-11-02,domain,zone.identifier,donut loader malware distribution via wmi
+2026-11-02,domain,zone.identifier,agenttesla malware distribution via ta0011 command and control
+2026-11-02,domain,zone.identifier,agenttesla malware distribution via javascript
+2026-11-02,email address,6767639243-wdqa.qukg.thbc.5akj@guest.booking.com,donut loader malware distribution via wmi
+2026-11-02,email address,6767639243-wdqa.qukg.thbc.5akj@guest.booking.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,6767639243-wdqa.qukg.thbc.5akj@guest.booking.com,agenttesla malware distribution via javascript
+2026-11-02,email address,a.alrayyes@aura-hospitality.com,donut loader malware distribution via wmi
+2026-11-02,email address,a.alrayyes@aura-hospitality.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,a.alrayyes@aura-hospitality.com,agenttesla malware distribution via javascript
+2026-11-02,email address,advising.service@advising.hsbc.com,donut loader malware distribution via wmi
+2026-11-02,email address,advising.service@advising.hsbc.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,advising.service@advising.hsbc.com,agenttesla malware distribution via javascript
+2026-11-02,email address,ajibo@hhautoinvestment.co.tz,donut loader malware distribution via wmi
+2026-11-02,email address,ajibo@hhautoinvestment.co.tz,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,ajibo@hhautoinvestment.co.tz,agenttesla malware distribution via javascript
+2026-11-02,email address,ana.sorato@gelnex.com,donut loader malware distribution via wmi
+2026-11-02,email address,ana.sorato@gelnex.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,ana.sorato@gelnex.com,agenttesla malware distribution via javascript
+2026-11-02,email address,cctld-billing@cscinfo.com,donut loader malware distribution via wmi
+2026-11-02,email address,cctld-billing@cscinfo.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,cctld-billing@cscinfo.com,agenttesla malware distribution via javascript
+2026-11-02,email address,clara.musmus@newmont.com,donut loader malware distribution via wmi
+2026-11-02,email address,clara.musmus@newmont.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,clara.musmus@newmont.com,agenttesla malware distribution via javascript
+2026-11-02,email address,coletter@aramex.com,donut loader malware distribution via wmi
+2026-11-02,email address,coletter@aramex.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,coletter@aramex.com,agenttesla malware distribution via javascript
+2026-11-02,email address,contact@comicegotistic.com,action1 malware distribution via vbs
+2026-11-02,email address,contact@danceartslc.com,action1 malware distribution via vbs
+2026-11-02,email address,contact@eatresultsandco.com,action1 malware distribution via vbs
+2026-11-02,email address,contact@encircleliver.com,action1 malware distribution via vbs
+2026-11-02,email address,contact@esokmakanlagi.com,action1 malware distribution via vbs
+2026-11-02,email address,contact@ivorexim.com,action1 malware distribution via vbs
+2026-11-02,email address,csr@takko.de,donut loader malware distribution via wmi
+2026-11-02,email address,csr@takko.de,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,csr@takko.de,agenttesla malware distribution via javascript
+2026-11-02,email address,dach.ap@motorolasolutions.com,donut loader malware distribution via wmi
+2026-11-02,email address,dach.ap@motorolasolutions.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,dach.ap@motorolasolutions.com,agenttesla malware distribution via javascript
+2026-11-02,email address,dbae.india19@deutsche.bank.in,donut loader malware distribution via wmi
+2026-11-02,email address,dbae.india19@deutsche.bank.in,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,dbae.india19@deutsche.bank.in,agenttesla malware distribution via javascript
+2026-11-02,email address,densityimport@ext.inditex.com,donut loader malware distribution via wmi
+2026-11-02,email address,densityimport@ext.inditex.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,densityimport@ext.inditex.com,agenttesla malware distribution via javascript
+2026-11-02,email address,dhl@neftgazrnash-kz.com,donut loader malware distribution via wmi
+2026-11-02,email address,dhl@neftgazrnash-kz.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,dhl@neftgazrnash-kz.com,agenttesla malware distribution via javascript
+2026-11-02,email address,dns-admin@cscglobal.com,donut loader malware distribution via wmi
+2026-11-02,email address,dns-admin@cscglobal.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,dns-admin@cscglobal.com,agenttesla malware distribution via javascript
+2026-11-02,email address,evelyn.macedo@chrobinson.com,donut loader malware distribution via wmi
+2026-11-02,email address,evelyn.macedo@chrobinson.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,evelyn.macedo@chrobinson.com,agenttesla malware distribution via javascript
+2026-11-02,email address,facundo.vivero@mdlz.com,donut loader malware distribution via wmi
+2026-11-02,email address,facundo.vivero@mdlz.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,facundo.vivero@mdlz.com,agenttesla malware distribution via javascript
+2026-11-02,email address,himanshu_kumar@cargill.com,donut loader malware distribution via wmi
+2026-11-02,email address,himanshu_kumar@cargill.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,himanshu_kumar@cargill.com,agenttesla malware distribution via javascript
+2026-11-02,email address,hipilei.fore@ccep.com,donut loader malware distribution via wmi
+2026-11-02,email address,hipilei.fore@ccep.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,hipilei.fore@ccep.com,agenttesla malware distribution via javascript
+2026-11-02,email address,info@lbhmalaysia.com,donut loader malware distribution via wmi
+2026-11-02,email address,info@lbhmalaysia.com,agenttesla malware distribution via ta0011 command and control
+2026-11-02,email address,info@lbhmalaysia.com,agenttesla malware distribution via javascript
+2026-11-02,email address,jp-anrres-tap@blue.gzsdkjy.net,phishing/malware campaign using geofencing
+2026-11-02,email address,jp-anrres-tap@gold.clscdcjgw.com,phishing/malware campaign using geofencing
+2026-11-02,email address,jp-anrres-tap@home.gzsdkjy.net,phishing/malware campaign using geofencing
+2026-11-02,email address,jp-anrres-tap@lake.gzsdkjy.net,phishing/malware campaign using geofencing
+2026-11-02,email address,sarah.bray@cupe218.ca,action1 malware distribution via vbs
+2026-11-02,email address,service.americanexpress.com@lhf8zh.info,phishing/malware campaign using headers fencing
+2026-11-02,email address,service.americanexpress.com@uml2ra.info,phishing/malware campaign using headers fencing
+2026-11-02,email address,support@amazon.com,phishing/malware campaign using geofencing
+2026-11-02,email address,support@lenixarion.com,action1 malware distribution via vbs
+2026-11-02,email address,support@spilworld.com,action1 malware distribution via vbs
+2026-11-02,hash,028b7c1c451765479927a369b0766fa2,agenttesla malware distribution via javascript
+2026-11-02,hash,1359ed70c1c6c6f0f7cb5dced24c0c37,action1 malware distribution via vbs
+2026-11-02,hash,21ee4a3755ea341733148407765a1d1f39abf7dc8eabee1529ba559f927827ff,action1 malware distribution via vbs
+2026-11-02,hash,2f52407927015a8bf4a2a6765ccb599bc438c9a19e1d4a5dda1f5292a0c0e50a,agenttesla malware distribution via javascript
+2026-11-02,hash,3191bd9691298ee6632ef7f498a640051eb4fadfb0b81571dd61ad7c04f845ad,action1 malware distribution via vbs
+2026-11-02,hash,3d2bd964ed2aacf46e40f3b53375f74a,action1 malware distribution via vbs
+2026-11-02,hash,47b68611e72ee75424597f5d3b50bd37,action1 malware distribution via vbs
+2026-11-02,hash,62d85ea17a70ef4ef3aa1d0abdd4e630,action1 malware distribution via vbs
+2026-11-02,hash,70916418ff0b6c2a12e8897ff622bdbb115435d38f0afe3ea981de1e7652ebb4,agenttesla malware distribution via javascript
+2026-11-02,hash,7a028106c35d2c3d81fb1e1931e75c4b6b841e13f1bd32f1cad4eda9e5aeb978,action1 malware distribution via vbs
+2026-11-02,hash,87324d4bbd6fd0603956d0f00996fb404fec5eac4f79cc6f5d04a0bd9f1a31c7,action1 malware distribution via vbs
+2026-11-02,hash,9f6f00005703561352d98a2ab2416c94a7926f351acedcce79b91e4743829b5c,donut loader malware distribution via wmi
+2026-11-02,hash,9f6f00005703561352d98a2ab2416c94a7926f351acedcce79b91e4743829b5c,agenttesla malware distribution via ta0011 command and control
+2026-11-02,hash,9f6f00005703561352d98a2ab2416c94a7926f351acedcce79b91e4743829b5c,agenttesla malware distribution via javascript
+2026-11-02,hash,a32d37efd91c9f488a9ca999660b09e686da60c21bc9f10043deaca6f8a6eb94,action1 malware distribution via vbs
+2026-11-02,hash,a989e1ff8e0e2a090e65226a2cfc6315,agenttesla malware distribution via javascript
+2026-11-02,hash,ac1079898ca40742ade8ffa1835506fd,donut loader malware distribution via wmi
+2026-11-02,hash,ac1079898ca40742ade8ffa1835506fd,agenttesla malware distribution via ta0011 command and control
+2026-11-02,hash,ac1079898ca40742ade8ffa1835506fd,agenttesla malware distribution via javascript
+2026-11-02,hash,b2dfae126006539f52947019e6562b08919ee953,action1 malware distribution via vbs
+2026-11-02,hash,cb502b78f9b18b66f3907d92e7ad9d2f,action1 malware distribution via vbs
+2026-11-02,hash,cc4b956919a6d35f033d2dae37eab57f,action1 malware distribution via vbs
+2026-11-02,hash,d3856dd839ba5f780b6e4b392005007e,action1 malware distribution via vbs
+2026-11-02,hash,dea4e9b4bf649dd2bd9edef934968212d4d434252e33e2b3b338d48edf31f18e,donut loader malware distribution via wmi
+2026-11-02,hash,dea4e9b4bf649dd2bd9edef934968212d4d434252e33e2b3b338d48edf31f18e,agenttesla malware distribution via ta0011 command and control
+2026-11-02,hash,dea4e9b4bf649dd2bd9edef934968212d4d434252e33e2b3b338d48edf31f18e,agenttesla malware distribution via javascript
+2026-11-02,hash,fd95b043b767b29f56d7547f63629c7e50d72141,action1 malware distribution via vbs
+2026-11-02,ip address,43.165.135.154,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthodod.0sz6ns.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthodod.0sz6ns.info/stream/live,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthogod.eg9ceu.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthojod.jk301o.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthokod.5yjfdf.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshortholod.ni4s8u.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.0xqvmw.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.4c0nyo.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.9zy6p8.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.sm0hyy.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.w287qb.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.wxi5xd.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoo26d.xzm3ec.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthooid.bffqy9.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoord.5om59q.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthosod.d5435z.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthotod.ay4p28.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthouod.z29x5o.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthowod.bs8i0n.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://aexshorthoyod.7kflby.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-02,url,https://codingcat.net/catalog/I6xEtyp,phishing/malware campaign using geofencing
+2026-11-02,url,https://ghtvct.com/content/0848IOB,phishing/malware campaign using geofencing
+2026-11-02,url,https://gxljl.com/redirect/c8Uho72,phishing/malware campaign using geofencing
+2026-11-02,url,https://hdsfhd.com/forward/2QS1pnD,phishing/malware campaign using geofencing
+2026-11-02,url,https://jkzhhpw.com/collection/32queO5,phishing/malware campaign using geofencing
+2026-11-02,url,https://klxj.net/collection/FZaINgW,phishing/malware campaign using geofencing
+2026-11-02,url,https://lgydr.com/forward/QaJ7Qe1,phishing/malware campaign using geofencing
+2026-11-02,url,https://nh-livid.vercel.app/action1.msi,action1 malware distribution via vbs
+2026-11-02,url,https://nh-livid.vercel.app/payment_sli,action1 malware distribution via vbs
+2026-11-02,url,https://nh-livid.vercel.app/sup100-rm4m4d9zcean,action1 malware distribution via vbs
+2026-11-02,url,https://omhnne.com/collection/ItLLDUz,phishing/malware campaign using geofencing
+2026-11-02,url,https://oskxxo.com/checkout/69mNFg1,phishing/malware campaign using geofencing
+2026-11-02,url,https://pkvirl.com/redirect/53hZE21,phishing/malware campaign using geofencing
+2026-11-02,url,https://rjtlrsv.com/checkout/7xtlw9E,phishing/malware campaign using geofencing
+2026-11-02,url,https://storage-department.storage.googleapis.com/b309fc4b35ee4f.html,phishing/malware campaign using geofencing
+2026-11-02,url,https://storage-department.storage.googleapis.com/e203f907c8bc46.html,phishing/malware campaign using geofencing
+2026-11-02,url,https://tuwiveyiw.z16.web.core.windows.net/gyoc09nzvt/,phishing/malware campaign using social engineering
+2026-11-02,url,https://uaueu.com/redirect/EMxG9sj,phishing/malware campaign using geofencing
+2026-11-02,url,https://up-theta-rose.vercel.app/sup100-rm4m4d9zcean,action1 malware distribution via vbs
+2026-11-02,url,https://vineciro.top/za31bgc8,phishing/malware campaign using social engineering
+2026-11-02,url,https://weirenren.net/catalog/HSSDZwh,phishing/malware campaign using geofencing
+2026-11-02,url,https://www.awakeserver.com/5CK71H5/27KQBZNB/?source_id=email&sub1=ibrahim&sub2=4Nov&sub3=SF2,phishing/malware campaign using geofencing
+2026-11-02,url,https://xinchaocz.com/collection/3ObNiEB,phishing/malware campaign using geofencing
+2026-11-02,url,https://xzytl.com/redirect/4imzSHh,phishing/malware campaign using geofencing
+2026-11-02,url,https://zhonganru-jp.com/,phishing/malware campaign using geofencing
+2026-11-02,url,https://zydcs.com/content/DkTcSAR,phishing/malware campaign using geofencing
+2026-11-03,domain,executioncontext.sessionstate.languagemode,action1 malware distribution via pdf
+2026-11-03,domain,www.ribav3.cc,xloader malware distribution via scheduled task
+2026-11-03,domain,zone.identifier,xloader malware distribution via scheduled task
+2026-11-03,email address,adnanali@winterbuilding.com,xworm malware distribution via cve-2017-0199
+2026-11-03,email address,asnat@marumaro.site,phishing/malware campaign using social engineering
+2026-11-03,email address,cburnett@burnettscrapmetals.com,xloader malware distribution via scheduled task
+2026-11-03,email address,contact@comicegotistic.com,action1 malware distribution via pdf
+2026-11-03,email address,contact@countymaine.com,action1 malware distribution via pdf
+2026-11-03,email address,contact@encircleliver.com,action1 malware distribution via pdf
+2026-11-03,email address,contact@lingyunka.com,action1 malware distribution via pdf
+2026-11-03,email address,daveta@ttp-pro.com,phishing/malware campaign using social engineering
+2026-11-03,email address,info@danceartslc.com,action1 malware distribution via pdf
+2026-11-03,email address,info@eatresultsandco.com,action1 malware distribution via pdf
+2026-11-03,email address,info@esokmakanlagi.com,action1 malware distribution via pdf
+2026-11-03,email address,jediah@osnkkxqxxg.roots-salon.net,phishing/malware campaign using social engineering
+2026-11-03,email address,jenna@edix.co.jp,phishing/malware campaign using social engineering
+2026-11-03,email address,kami@tonari-aru.jp,phishing/malware campaign using social engineering
+2026-11-03,email address,klink@slime.org,phishing/malware campaign using social engineering
+2026-11-03,email address,mailuser@snzjsteel.com,xworm malware distribution via cve-2017-0199
+2026-11-03,email address,miwa@wyzij.askacare.com,phishing/malware campaign using social engineering
+2026-11-03,email address,savita@ggtcyj.matsumoto-pain-clinic.com,phishing/malware campaign using social engineering
+2026-11-03,email address,support@centrovitali.com,action1 malware distribution via pdf
+2026-11-03,email address,tawauna@hishimo.net,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@28nb3s.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@3dgsup.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@9rn6cu.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@a9wmn1.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@de511m.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@lhf8zh.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@lx7twm.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@skj8r9.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@uml2ra.info,phishing/malware campaign using social engineering
+2026-11-03,email address,tu.mail-uccard.co.jp@w0bn9a.info,phishing/malware campaign using social engineering
+2026-11-03,email address,yuen@enjoyawaji.com,phishing/malware campaign using social engineering
+2026-11-03,hash,09a877f3347b2a6969eff7db3176fc8b9055ab93,action1 malware distribution via pdf
+2026-11-03,hash,21b54bb7037d718b81acb69d6638ef564b597b8e62097c693b815d9916051b72,action1 malware distribution via pdf
+2026-11-03,hash,26d091591ff8815ec6076416c1e4a9b1,action1 malware distribution via pdf
+2026-11-03,hash,2b6bb0af7ff90416dd9c06d40af7fac197f01a31a604ef981262e71502c08e7f,xworm malware distribution via cve-2017-0199
+2026-11-03,hash,37e4deb57b3ec0b3be02e881e498de997600cd04,xloader malware distribution via scheduled task
+2026-11-03,hash,3fca57552a6225f7d37826ebdf50e8c69c5939f10da07781bd0bba8dd4a102dc,action1 malware distribution via pdf
+2026-11-03,hash,5d5b7e342ce541742f21ef56f6f0be78,action1 malware distribution via pdf
+2026-11-03,hash,6d6874b71b49b8992bf021ede7e9bfd1,action1 malware distribution via pdf
+2026-11-03,hash,7289d9a668890b8ae24665c83811df5b,xworm malware distribution via cve-2017-0199
+2026-11-03,hash,7675b38aabebc8427171447edd484b5b,xloader malware distribution via scheduled task
+2026-11-03,hash,839e0c575347715a08cf83c18e5bc734,action1 malware distribution via pdf
+2026-11-03,hash,89502d21914e415b82c44128921ef0a28bb0cd41c0aa7e3a6202ebbd71724e76,xloader malware distribution via scheduled task
+2026-11-03,hash,995625e22fe3ec7d3a8b598ccbb855a7,xloader malware distribution via scheduled task
+2026-11-03,hash,a63d01912b8e6e1bd485df40a108a0e0,xloader malware distribution via scheduled task
+2026-11-03,hash,a89a9dee844b31f32197294499836ae997fae7e738e1b0d6bffdca97c2389496,action1 malware distribution via pdf
+2026-11-03,hash,c2fe4f6af2d5f7499437d29137530121aa429e423f4d8a509781c17ccdfe2caa,xloader malware distribution via scheduled task
+2026-11-03,hash,cdb696454c5cd8db46d1cb15549c03b1dad84cb6d7659e4c1398e95cecdb97c0,action1 malware distribution via pdf
+2026-11-03,hash,d447a06cba8d3dbe80e09d73dd64576836b258961ee0d3ba56cf26cea7962b49,xloader malware distribution via scheduled task
+2026-11-03,hash,e0f0e0607c1c948897cf64d698ce96a6,action1 malware distribution via pdf
+2026-11-03,hash,e52877924d781d3abe7e314a9c7e4011e1f796e02662138f71a7b96023702b8a,xworm malware distribution via cve-2017-0199
+2026-11-03,hash,ef8909bde31a0b4044f6004eaae61934,action1 malware distribution via pdf
+2026-11-03,ip address,104.249.10.224,xworm malware distribution via cve-2017-0199
+2026-11-03,url,http://192.255.195.153/88/bestofluck.hta?ASSHOLES.IIMS,xworm malware distribution via cve-2017-0199
+2026-11-03,url,http://192.255.195.153/88/proejctgoodforme.vbs,xworm malware distribution via cve-2017-0199
+2026-11-03,url,http://192.255.195.153/88/secured_stub.ps1?PNG,xworm malware distribution via cve-2017-0199
+2026-11-03,url,http://192.255.195.153/httpswww.entrepreneur.comgrowingis-a-businesswhat-is-globalization-in-business-everything-you-need-to443114999t89r8t98e9rt8e9r8t98edfgwse.IIMS,xworm malware distribution via cve-2017-0199
+2026-11-03,url,http://po-pi-ten.vercel.app/fedex-awb,action1 malware distribution via pdf
+2026-11-03,url,http://www.bengkelmobilgarut.com/nhjq/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.bengkelmobilgarut.com/nhjq/?21fK=tf1XrxYp&DQxxTPg=GlBI9t1CwUKcItTUfnAx3tsM2pUPIiMIeQ7AdhGqIngd9JFPAve69KyP1WbJJ7QkcSErn1LeV7TZoFA5nZlJfq+YAlOX5zRGbMTS6YGqoR0Bzrf4dcB1MllVmkQDlfyGHlklRwC6ovoDuVcFBGkzkug=,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.junmol.com/ab6m/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.junmol.com/ab6m/?DQxxTPg=WYRQfDcxFYjK4U1ZFPLdAyTa39B4BnawTreQfDfXvW1M+1gU244iQ4RcUY9r10uyxuWlWkYG2/SfVLcvMr0PZBqdnfDe0QQ2P0jGwU9BSvJSt86m0eRkRZWSDbs4AJO9uzYxnI0+1VBzKwFLQLeTAj0=&21fK=tf1XrxYp,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.junmol.com/ab6m/?H0wB=DMjCXdTH4v2-bJB6&mTvYq3ad=WYRQfDcxFYjK4U1ZFPLdAyTa39B4BnawTreQfDfXvW1M+1gU244iQ4RcUY9r10uyxuWlWkYG2/SfVLcvMr0PZBqdnfDe0QQ2P0jGwU1kdp9ht8mTmeRacL+SEqs+DpnUsTMnx4kQqkdTMm1Hd5iRZ0u6MXqXOZ8MiQ==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.junmol.com/ab6m/?wMNmu=mk085&U5pRb71Z=WYRQfDcxFYjK4U1ZFPLdAyTa39B4BnawTreQfDfXvW1M+1gU244iQ4RcUY9r10uyxuWlWkYG2/SfVLcvMr0PZBqdnfDe0QQ2P0jGwU9xadRhs/SipuZKUY6VNLMkDpjcsTZ034cw7W0hNgJ1d5iSTg70Dn2JOZ8MiQ==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.junmol.com/ab6m/?yNx9JC=WYRQfDcxFYjK4U1ZFPLdAyTa39B4BnawTreQfDfXvW1M+1gU244iQ4RcUY9r10uyxuWlWkYG2/SfVLcvMr0PZBqdnfDe0QQ2P0jGwU5kX9Rhs/+2qu1ad5SVN7cjA7PUkzknz7k17ltTMHNxTJiRQTK6NFiXOZ8MiQ==&INAQv=htXhnX,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.junmol.com/ab6m/?zoPH=FWoMnLz-xPYbbG&xVZrkizX=WYRQfDcxFYjK4U1ZFPLdAyTa39B4BnawTreQfDfXvW1M+1gU244iQ4RcUY9r10uyxuWlWkYG2/SfVLcvMr0PZBqdnfDe0QQ2P0jGwU5BSuJns8v7ruRaUZ6MIas9B4mh3TAPkdE1qVteYBcQKA==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.mhsp.mw/5yuo/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.mhsp.mw/5yuo/?DQxxTPg=oGX9qkU2souoFjzj7GdBF3/U0int1n4i4/zsEMv3o8U/OVE7Xv0KkmcR35/IEwlV7HQV4kDP+oWrq0eMt8fR/KYFRmBRZi/sBJh4R/5ng9DOV39E6kxm4YJBeD2Pu2PaXmxmuxp77Ssh65LusOTZ878=&21fK=tf1XrxYp,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.mhsp.mw/5yuo/?U5pRb71Z=oGX9qkU2souoFjzj7GdBF3/U0int1n4i4/zsEMv3o8U/OVE7Xv0KkmcR35/IEwlV7HQV4kDP+oWrq0eMt8fR/KYFRmBRZi/sBJh4R/5XoPb9U0VAnU5I9ZlGQTWTtWi7VGwj+BB11RZz9pHQh8vYv4xbudaJWWeMMw==&wMNmu=mk085,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.mhsp.mw/5yuo/?mTvYq3ad=oGX9qkU2souoFjzj7GdBF3/U0int1n4i4/zsEMv3o8U/OVE7Xv0KkmcR35/IEwlV7HQV4kDP+oWrq0eMt8fR/KYFRmBRZi/sBJh4R/xCv739V3hxokxY1KhBZy2JtWmzVGlw4B5VkjwB8v7ih8vblskVhtGXWWeMMw==&H0wB=DMjCXdTH4v2-bJB6,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.mhsp.mw/5yuo/?xVZrkizX=oGX9qkU2souoFjzj7GdBF3/U0int1n4i4/zsEMv3o8U/OVE7Xv0KkmcR35/IEwlV7HQV4kDP+oWrq0eMt8fR/KYFRmBRZi/sBJh4R/9ng8D7U3oZlUxY9YlfVC2KvHnGOGpYtkZwkSAMoIS12A==&zoPH=FWoMnLz-xPYbbG,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.mhsp.mw/5yuo/?yNx9JC=oGX9qkU2souoFjzj7GdBF3/U0int1n4i4/zsEMv3o8U/OVE7Xv0KkmcR35/IEwlV7HQV4kDP+oWrq0eMt8fR/KYFRmBRZi/sBJh4R/9Clvb9U05UkUVY04NGQjGUuEOzdmNw6C5w1iAB8ODUvMvbsLAVg/OXWWeMMw==&INAQv=htXhnX,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.perugiafisioterapia.it/ff97/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.perugiafisioterapia.it/ff97/?DQxxTPg=1ufvpZT7yBviZWcw4Z1PfeDK5MUR2OSqxw8h2HajzIeInov/xICrB924IHSyGfyMY74WYk2L8uMNiJYzpZ5DamY6AeYmoaDEnv0a0i+7HWt0uSIqJu09O7+IsdGZ2Ix0z5tK3LPqDyNZFzqaGjR8fFg=&21fK=tf1XrxYp,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.perugiafisioterapia.it/ff97/?U5pRb71Z=1ufvpZT7yBviZWcw4Z1PfeDK5MUR2OSqxw8h2HajzIeInov/xICrB924IHSyGfyMY74WYk2L8uMNiJYzpZ5DamY6AeYmoaDEnv0a0i+LPk1HvRguUe8TL6SPiNmF1ocVxZsPn7nkNx4LCjmkLRt9MGvTXe2o2t3Low==&wMNmu=mk085,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.perugiafisioterapia.it/ff97/?mTvYq3ad=1ufvpZT7yBviZWcw4Z1PfeDK5MUR2OSqxw8h2HajzIeInov/xICrB924IHSyGfyMY74WYk2L8uMNiJYzpZ5DamY6AeYmoaDEnv0a0i2eIQZHuSUfbu0DDpWIrsGf1oYdxZ5ch7fEcDR5DlaWLRt+GS6dYuq22t3Low==&H0wB=DMjCXdTH4v2-bJB6,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.perugiafisioterapia.it/ff97/?xVZrkizX=1ufvpZT7yBviZWcw4Z1PfeDK5MUR2OSqxw8h2HajzIeInov/xICrB924IHSyGfyMY74WYk2L8uMNiJYzpZ5DamY6AeYmoaDEnv0a0i67HXtBvSd3We0DL7SWncGc35ZoqZ100e/hcyh0XCzBcg==&zoPH=FWoMnLz-xPYbbG,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.perugiafisioterapia.it/ff97/?yNx9JC=1ufvpZT7yBviZWcw4Z1PfeDK5MUR2OSqxw8h2HajzIeInov/xICrB924IHSyGfyMY74WYk2L8uMNiJYzpZ5DamY6AeYmoaDEnv0a0i6eCE1HvRM6XeQDCb6Pi92C26wd55Rcj4fhNCh5DEigFht+P1edZ8i22t3Low==&INAQv=htXhnX,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.ribav3.cc/ameb/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.ribav3.cc/ameb/?DQxxTPg=64pV7oQR89K6SGrI2VXzlKfleaNomF3sSfzekQ8NAgEHO21HXxns1KUDBtfUge3BXvcP8zkTDBFP5wMEwTag8hh/2fS3iYIAyfxZZSGmrGQZkWn0kTg84GdAmJykqC2yK8+p6deF5lPf4M+CwWBglzk=&21fK=tf1XrxYp,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.ribav3.cc/ameb/?INAQv=htXhnX&yNx9JC=64pV7oQR89K6SGrI2VXzlKfleaNomF3sSfzekQ8NAgEHO21HXxns1KUDBtfUge3BXvcP8zkTDBFP5wMEwTag8hh/2fS3iYIAyfxZZSCDuUIqlVjk6jEC0mZHopC/qw3bA8C/uuOO3Vj/+724zU9i1DawBMGwFZKFqQ==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.ribav3.cc/ameb/?mTvYq3ad=64pV7oQR89K6SGrI2VXzlKfleaNomF3sSfzekQ8NAgEHO21HXxns1KUDBtfUge3BXvcP8zkTDBFP5wMEwTag8hh/2fS3iYIAyfxZZSODkAkqkW7B2TgC1U1Ah4yipifbIcq/stOrmUT/+aOO9k9i8k+wAeOwFZKFqQ==&H0wB=DMjCXdTH4v2-bJB6,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.ribav3.cc/ameb/?wMNmu=mk085&U5pRb71Z=64pV7oQR89K6SGrI2VXzlKfleaNomF3sSfzekQ8NAgEHO21HXxns1KUDBtfUge3BXvcP8zkTDBFP5wMEwTag8hh/2fS3iYIAyfxZZSGWj0IqlVPw5joS9HxHoZS4pibTIc/sqt2L3m6N/cy89k9h2wr+PuSuFZKFqQ==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.ribav3.cc/ameb/?zoPH=FWoMnLz-xPYbbG&xVZrkizX=64pV7oQR89K6SGrI2VXzlKfleaNomF3sSfzekQ8NAgEHO21HXxns1KUDBtfUge3BXvcP8zkTDBFP5wMEwTag8hh/2fS3iYIAyfxZZSCmrHQslWyp7jgC9GxetIyhrzeuTcmX5IuOmljyq9nZqQ==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.tahuwalik.shop/wv1l/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.tahuwalik.shop/wv1l/?DQxxTPg=aiU0Lu70g1y95YjKwOFmsJpE9hPZtyy3+z6MlLeAZOjf4OgTt4BnQP0WIFXpDeepDd/G3mIQMjolJJqaYNVSEzVFS/kTe5Qh9vPQVU6NYneAKwEoWnkXxFOa8z7WnRbPL1tc0mA4BINBl40DG7NWMNE=&21fK=tf1XrxYp,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.tahuwalik.shop/wv1l/?U5pRb71Z=aiU0Lu70g1y95YjKwOFmsJpE9hPZtyy3+z6MlLeAZOjf4OgTt4BnQP0WIFXpDeepDd/G3mIQMjolJJqaYNVSEzVFS/kTe5Qh9vPQVU69QVGzLzssLXs50EidyjbKkx2uJVsZkWo2PL4Tio49LJxXfOKMTvBWJZ0NuQ==&wMNmu=mk085,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.tahuwalik.shop/wv1l/?mTvYq3ad=aiU0Lu70g1y95YjKwOFmsJpE9hPZtyy3+z6MlLeAZOjf4OgTt4BnQP0WIFXpDeepDd/G3mIQMjolJJqaYNVSEzVFS/kTe5Qh9vPQVUyoXhqzKwYdEnkp8Xma7C7QkxymJV5KiWQWe5RhjuEPLJxUVafCcfdIJZ0NuQ==&H0wB=DMjCXdTH4v2-bJB6,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.tahuwalik.shop/wv1l/?xVZrkizX=aiU0Lu70g1y95YjKwOFmsJpE9hPZtyy3+z6MlLeAZOjf4OgTt4BnQP0WIFXpDeepDd/G3mIQMjolJJqaYNVSEzVFS/kTe5Qh9vPQVU+NYme1LwR1JXkp0FiE3y7TmgzTSV1i3zwzeIhs3JtYcw==&zoPH=FWoMnLz-xPYbbG,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.tahuwalik.shop/wv1l/?yNx9JC=aiU0Lu70g1y95YjKwOFmsJpE9hPZtyy3+z6MlLeAZOjf4OgTt4BnQP0WIFXpDeepDd/G3mIQMjolJJqaYNVSEzVFS/kTe5Qh9vPQVU+od1GzLzA4IXAp9lKdyTLNnjamB1RKgVQzP4hhjP85F5xUc97CdNVIJZ0NuQ==&INAQv=htXhnX,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.yousayi.com/8r2q/,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.yousayi.com/8r2q/?DQxxTPg=iRGZ9TQ5JZHpTLxf5IVjHQ5Rbbejfvk0RNSaZTPm80NNKb0mssZiUFkLVYogeRMEkZCVuVJqtL0NHaP4uOx3X0TEJONo/fPYqDfp6twbxhaWpQK4afKQfpetcrNd29Y+oJyefyA3qo7WFp5ay0H7vXo=&21fK=tf1XrxYp,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.yousayi.com/8r2q/?H0wB=DMjCXdTH4v2-bJB6&mTvYq3ad=iRGZ9TQ5JZHpTLxf5IVjHQ5Rbbejfvk0RNSaZTPm80NNKb0mssZiUFkLVYogeRMEkZCVuVJqtL0NHaP4uOx3X0TEJONo/fPYqDfp6t4++nulpQWNIfKuS72tbaNb1dxXqpmIJCQZ1Zn2D/JW/G752AzPRrewSUNxlw==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.yousayi.com/8r2q/?INAQv=htXhnX&yNx9JC=iRGZ9TQ5JZHpTLxf5IVjHQ5Rbbejfvk0RNSaZTPm80NNKb0mssZiUFkLVYogeRMEkZCVuVJqtL0NHaP4uOx3X0TEJONo/fPYqDfp6t0+0zCloTOoEvuuTJaqSL9G2PZXiJOILBQ8kYX2Dexgx275/nXPQ5WwSUNxlw==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.yousayi.com/8r2q/?wMNmu=mk085&U5pRb71Z=iRGZ9TQ5JZHpTLxf5IVjHQ5Rbbejfvk0RNSaZTPm80NNKb0mssZiUFkLVYogeRMEkZCVuVJqtL0NHaP4uOx3X0TEJONo/fPYqDfp6twr5TCloTi8HvC+aoyqS7tB1d1fqpzbPCo5krOEC51k/G768UmBebCuSUNxlw==,xloader malware distribution via scheduled task
+2026-11-03,url,http://www.yousayi.com/8r2q/?zoPH=FWoMnLz-xPYbbG&xVZrkizX=iRGZ9TQ5JZHpTLxf5IVjHQ5Rbbejfvk0RNSaZTPm80NNKb0mssZiUFkLVYogeRMEkZCVuVJqtL0NHaP4uOx3X0TEJONo/fPYqDfp6t0bxgajoQflFvKuapyzXqNY3Mwixpqgcnw81oX7XYgBow==,xloader malware distribution via scheduled task
+2026-11-03,url,https://advance.xwqnsj.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://apology.fulqhj.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoialsonc.mbudfb.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiaosonc.myvsiw.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiasonc.bdjxnasj.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiasonc.bzqztvx.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiasonc.xeduvt.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiasondc.ibxga.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiastonc.nrgzae.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiasvonc.dscgbu.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoiasyonc.bdjxkicm.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://asoionc.bdjxpbub.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://assault.jpridt.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://assault.jpridt.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://blueress.zdmeevv.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://bornage.spasdbd.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://careful.hruofp.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://cinema.fzwfac.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://classwise.xuffe.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://climate.htietz.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://connect.utqkav.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://convert.nditcc.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://create.athoen.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://decorate.euboza.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://decorate.euboza.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://describe.ywqsqj.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://describe.ywqsqj.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://emotion.mnsobz.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://engineer.ulesxt.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://feature.mtxkkd.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://financialate.fij5fu.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://functial.ufyfjo.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://i2or.bngta.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://instead.fvqrxr.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://instead.fvqrxr.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://journey.ysuiwj.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://k9.ru/maCs45,xworm malware distribution via cve-2017-0199
+2026-11-03,url,https://kaiafuuj.ad8pqi.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiairior.rjrjdk.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiancient.gnhosx.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiarticle.wgnsam.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaibedroom.ggnamt.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaibenefit.ahmyzs.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiblanket.tmynyz.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaibotanist.92orf5.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaibuilder.zhzztq.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaicellibility.9ik6id.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaichoiceid.bdjxgved.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaicollege.tdipmf.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiconsist.beyulm.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaicontrol.tvqhcu.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaicourseenne.qo1wp6.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaicurrent.oagqya.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaicustom.tpgzof.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaidensity.hlpmto.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaidinner.huenjd.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaidormant.deivhx.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaidormery.8z7jrz.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiearning.webrle.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaieducate.dlfjgk.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiemployee.kglrgg.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiender.lklebb.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaienormous.yiwypb.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiexplore.oapfkf.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaifailure.ijoppq.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaifinancialen.iw673t.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaigenuine.fynyzp.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiglobal.bxcvqr.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaigrowing.efrzre.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiin1dom.hrcjvu.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiincrease.kvlrfw.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kailegal.edkz1j.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kailiberly.vfddlf.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaimmense.fsdqdi.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kainecklace.xzxctd.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kainetwork.ezeapf.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiobvious.imvjig.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaioccasion.mwitim.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiorganic.wluqvu.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiparking.sqxzxt.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaipioneer.mhnhlu.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiposition.dhmnsw.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaipoverty.ilsvzn.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiprinair.fmnfvw.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiquality.okysvq.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kairawing.ngsilj.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaisuccess.hxlqdy.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaitelline.cy53pi.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaithership.tdvqnp.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaivivheatfy.grclix.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://kaiyourless.qgvktv.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://landing.hbyloc.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://landing.hbyloc.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://library.kkfifb.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://library.kkfifb.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://lubricality.hnbrar.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://mansion.rlzfcm.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://mansion.rlzfcm.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://measure.zurzus.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://middleie.dizmkvo.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://mortite.8ata02.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://pleasant.sdomat.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://pneufearar.kiuhgfr.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://po-pi-ten.vercel.app/FedEx.pdf,action1 malware distribution via pdf
+2026-11-03,url,https://po-pi-ten.vercel.app/action1.msi,action1 malware distribution via pdf
+2026-11-03,url,https://privacy.wharud.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://privacy.wharud.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://provide.tyyfuf.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://receive.svjpnx.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://receive.svjpnx.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://rhigcrimelet.chktxw.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacoastlet.intfzz.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saconstlet.hmejnq.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacoostlet.ywvhtrc.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacorstlet.krxtju.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacosbtlet.eimrncv.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacoscztlet.xirjepx.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacostelet.hjbyxo.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacoustlet.vtrrdpb.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacpostlet.xiiuhsr.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sacstlet.mtrnskc.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sactostlet.wtfedco.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindlrdkcrna.v5w63.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdacrna.xkq0e.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcbrna.xlv1o.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdccrna.4ye85.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcgrna.pd257.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdchrna.3r9z2.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcqrna.3ye8j.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrena.am3q8.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrfna.9sq46.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrmna.rmu2z8.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrna.9urpp5.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrnda.k8x31.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrnxa.n6k37.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrrna.6dh9v.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrrna.jfy5b.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrsna.2bf79.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcrvna.v8nsa2.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdctrna.n2gc7.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcwrna.s7ky2.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdcyrna.4wb5r.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdicrna.v3nz9.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdjcrna.7jt18.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdocrna.9p2s5.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrducrna.5td7h.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saindrdzcrna.gm492.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saionexbefold.b1dmbu.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saionmiasma.ph-bossph.com/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnojpplogion.zqlaoja.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.7dhdbd.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.dn7ren.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.fjc3dh.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.h8bw7d.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.ld01dj.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.n7r24f.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.rq8fbl.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisnoployele.xhdbv7.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisoeemify.szoun89.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisoiseasei.6ixr87x.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisolegous.fi9x5h7.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwakyer.y8kk2x.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwalyer.ddm1tk.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwayfer.xvf25w.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwfayer.8g0cia.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwgayer.m4a167.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwiayer.331bci.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwoayer.rt34rk.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwsayer.mcuub.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomcwvayer.nbvkwk.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomimery.07ggdtj.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisomimery.07ggdtj.info/stream/live,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisoortitious.v72fep1.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisosendid.kbh94p8.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saisotureaire.k9205n6.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saissodbn202607oint.2pdwpd.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saissodbn202607oint.j6ahnk.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://saissodbn202607oint.u0fnd.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sasd2s.y13e97.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sawcostlet.mrstbye.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://secbond.krogk6.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://seccond.cinm32.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://secmond.h35j83.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://secolnd.o2vhu6.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://second.ughf5v.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://secovnd.xvbks7.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://secoxnd.kt07ym.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sonobot.latermost.fiyws.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sonpros.jtqmbr.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sontich.fufdwef.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://splanctimage.wijfawd.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafelectitive.iuw9s0w.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafflexal.ows1klu.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqaflocal.3je6u0x.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafnocsouthance.mfwhc2g.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafnoxorium.xa2pnic.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafongressa.j3arr6n.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafpurgitor.fiv5ee8.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafscissate.4pwuc2x.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://sqafwallast.2nk854d.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://stanni3or.iuiva.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://stanni4or.anwqgi.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://stinguator.yiwqwyj.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://studmeetacle.vkbbwrm.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ternson.pkkik.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://thought.xieqkn.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://thought.xieqkn.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacuftetpete.9v7u2.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutdetpete.2t8z6.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacuteatpete.3n2t9.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpeete.wai7q.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpeqte.zsfv80.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpete.8mq57.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpete.9k3v7.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpiete.2d8w5.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpoete.4jz62.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpoete.4jz62.info/stream/live,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetppete.6h7u3.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetprete.8zt29.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetptete.x7b3f.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpuete.7gq41.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpwete.qjvna0.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutetpyete.5r9s2.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutgetpete.4wp38.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacuthetpete.6x2t5.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutjetpete.3z9w8.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutketpete.8a3v2.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucacutsetpete.5p9w1.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucdeardjp.dopqoht.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucdeardjp.srcdoaz.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucondetailaire.b4ubju.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucorsutsure.zawm5o.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucpicarium.krgv3z.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucproduct.e5f17w.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdaaoditiv.vebqkv.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdadoditiv.ywcgcgd.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdaeoditiv.chwkeb.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdaioditiv.tt3snu.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdaofditiv.vpcysu.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdaogditiv.zchml.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdaroditiv.df74kx.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdasoditiv.hgglwc.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdatoditiv.fxc7f.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdauoditiv.mygtutk.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdayoditiv.iu2bu.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdqaoditiv.fhpjzs.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ucrdwaoditiv.8w6b9.asia/H80AoO,phishing/malware campaign using social engineering
+2026-11-03,url,https://ungulage.yvu43c.info/H80AoO,phishing/malware campaign using social engineering
+2026-11-04,domain,amazonx-alpha.vercel.app,action1 malware distribution via pdf
+2026-11-04,domain,chrome.mojom.utilwin,action1 malware distribution via pdf
+2026-11-04,domain,csca5d7283ca1414c4f8044f5cc7cc5d1c1.tmp,action1 malware distribution via pdf
+2026-11-04,domain,executioncontext.sessionstate.languagemode,action1 malware distribution via pdf
+2026-11-04,domain,microsoft.net,action1 malware distribution via pdf
+2026-11-04,domain,mojom.assetstoreservice,action1 malware distribution via pdf
+2026-11-04,domain,mojom.collectionsdatamanager,action1 malware distribution via pdf
+2026-11-04,domain,mojom.extractor,action1 malware distribution via pdf
+2026-11-04,domain,mojom.winrtappidservice,action1 malware distribution via pdf
+2026-11-04,domain,network.mojom.networkservice,action1 malware distribution via pdf
+2026-11-04,domain,qk5gte4f.cmdline,action1 malware distribution via pdf
+2026-11-04,domain,quarantine.mojom.quarantine,action1 malware distribution via pdf
+2026-11-04,domain,res4c57.tmp,action1 malware distribution via pdf
+2026-11-04,domain,storage.mojom.storageservice,action1 malware distribution via pdf
+2026-11-04,domain,unzip.mojom.unzipper,action1 malware distribution via pdf
+2026-11-04,domain,zone.identifier,action1 malware distribution via pdf
+2026-11-04,email address,contact@comicegotistic.com,action1 malware distribution via pdf
+2026-11-04,email address,contact@encircleliver.com,action1 malware distribution via pdf
+2026-11-04,email address,contact@ivorexim.com,action1 malware distribution via pdf
+2026-11-04,email address,info@danceartslc.com,action1 malware distribution via pdf
+2026-11-04,email address,info@eatresultsandco.com,action1 malware distribution via pdf
+2026-11-04,email address,infos@ivorexim.com,action1 malware distribution via pdf
+2026-11-04,email address,rt@rcc.uchicago.edu,action1 malware distribution via pdf
+2026-11-04,email address,support@lenixarion.com,action1 malware distribution via pdf
+2026-11-04,email address,support@spilworld.com,action1 malware distribution via pdf
+2026-11-04,hash,11ce6eea17dcdf8bc348fce6d92b69f1,action1 malware distribution via pdf
+2026-11-04,hash,24d7b079f623e345518a30fa85b3b0d1cf5d5a7c,action1 malware distribution via pdf
+2026-11-04,hash,4b56bc7f319c0ac90d3ad3c85780c8cd,action1 malware distribution via pdf
+2026-11-04,hash,51811d66cb20dfdf222d66013eb5927029c476c62ae46bfc9a62ba5919d0bd31,action1 malware distribution via pdf
+2026-11-04,hash,5ec48f9eaeeecb17adf53d735725c4d8168f67e9e5c87afb9f0c0f442494e1bf,action1 malware distribution via pdf
+2026-11-04,hash,644f4b0d483b5c28ec4b0b1c823e93a9,action1 malware distribution via pdf
+2026-11-04,hash,68ca816b6d2c74abc870fb6e0722d31469cf6033c318533ecdf004601fb4a51c,action1 malware distribution via pdf
+2026-11-04,hash,c670e847712a5c2d0ac143e929baaebdee53f4c99dcae21a0808692e0da85eb1,action1 malware distribution via pdf
+2026-11-04,hash,d42948a7044a2f9d5f06e687e20c00d8,action1 malware distribution via pdf
+2026-11-04,hash,f0af9e7064edbe7df0f53aa10f6b764f,action1 malware distribution via pdf
+2026-11-04,hash,f6f9c322ba87effeebd1cc2e488a4d92,action1 malware distribution via pdf
+2026-11-04,ip address,10.127.0.1,action1 malware distribution via pdf
+2026-11-04,ip address,104.18.23.222,action1 malware distribution via pdf
+2026-11-04,ip address,127.0.0.1,action1 malware distribution via pdf
+2026-11-04,ip address,128.85.113.138,action1 malware distribution via pdf
+2026-11-04,ip address,142.250.140.100,action1 malware distribution via pdf
+2026-11-04,ip address,142.250.151.132,action1 malware distribution via pdf
+2026-11-04,ip address,142.251.29.94,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.109.154,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.109.210,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.109.215,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.109.218,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.109.34,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.27.11,action1 malware distribution via pdf
+2026-11-04,ip address,150.171.28.11,action1 malware distribution via pdf
+2026-11-04,ip address,172.217.119.4,action1 malware distribution via pdf
+2026-11-04,ip address,199.232.214.172,action1 malware distribution via pdf
+2026-11-04,ip address,2.21.64.146,action1 malware distribution via pdf
+2026-11-04,ip address,23.11.41.157,action1 malware distribution via pdf
+2026-11-04,ip address,40.126.31.2,action1 malware distribution via pdf
+2026-11-04,ip address,52.123.242.30,action1 malware distribution via pdf
+2026-11-04,ip address,52.41.75.35,action1 malware distribution via pdf
+2026-11-04,ip address,57.155.104.224,action1 malware distribution via pdf
+2026-11-04,ip address,64.29.17.195,action1 malware distribution via pdf
+2026-11-04,url,https://amazonx-alpha.vercel.app/amaz,action1 malware distribution via pdf
+2026-11-04,url,https://amazonx-alpha.vercel.app/amazon.pdf,action1 malware distribution via pdf
+2026-11-04,url,https://amazonx-alpha.vercel.app/wafaction1.msi,action1 malware distribution via pdf
+2026-11-04,url,https://tria.ge/261104-weksgayv4m/behavioral2,action1 malware distribution via pdf
+2026-11-05,email address,jp-anrres-tap@mail.xiepaopao.com,phishing/malware campaign using headers fencing
+2026-11-05,email address,jp-anrres-tap@mail.zhaowangcai.com,phishing/malware campaign using headers fencing
+2026-11-05,email address,jp-anrres-tap@news.zhaowangcai.com,phishing/malware campaign using headers fencing
+2026-11-05,email address,jp-anrres-tap@park.xiepaopao.com,phishing/malware campaign using headers fencing
+2026-11-05,email address,jp-anrres-tap@rain.emkeji.com,phishing/malware campaign using headers fencing
+2026-11-05,email address,jp-anrres-tap@snow.zhaowangcai.com,phishing/malware campaign using headers fencing
+2026-11-05,email address,jp-anrres-tap@wind.wyzhizao.com,phishing/malware campaign using headers fencing
+2026-11-05,hash,513e65a283d46d714b406b67b52c72c3ecbfe238ab831ec0c484df29825dcf43,phishing/malware campaign using headers fencing
+2026-11-05,hash,b26e92d77b5d83d80588227698d43b7d1670130745640d3de6e0ef4610478878,phishing/malware campaign using headers fencing
+2026-11-05,url,https://0731cxzc.com/BY9Tr9POrJ.nagasaki.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://ahhyhj.com/9G9X5IzFNV.niigata-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://apk.downioaeds-japan.com/apk/amazon%E9%85%8D%E9%80%81,phishing/malware campaign using headers fencing
+2026-11-05,url,https://apk.downioaeds-japan.com/apk/amazon%E9%85%8D%E9%80%81%E7%8A%B6%E6%B3%81,phishing/malware campaign using headers fencing
+2026-11-05,url,https://askthedocto-jp.com/,phishing/malware campaign using headers fencing
+2026-11-05,url,https://bailingtongxin.com/OWXX9jBIf3.kurashiki.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://cdbyj.com/release/Cy2bn0k,phishing/malware campaign using headers fencing
+2026-11-05,url,https://cqzry.com/invite/uhwj/accept,phishing/malware campaign using headers fencing
+2026-11-05,url,https://cysypipe.com/UamnswxLb3.nagasaki.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://dadetek.com/2ju2V5H2Nh.fukuyama.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://dgxfny.com/collection/9MgXJOa0c7,phishing/malware campaign using headers fencing
+2026-11-05,url,https://dw2005.com/GDXTFHoHos.sagamihara.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://eirtb.com/collection/1n1qcg8,phishing/malware campaign using headers fencing
+2026-11-05,url,https://fkdseed.com/mnvTpLEYg0.yokohama.com,phishing/malware campaign using headers fencing
+2026-11-05,url,https://gjsafe.com/collection/1rO2GHSAa3,phishing/malware campaign using headers fencing
+2026-11-05,url,https://gzsskj.com/checkout/2gyaU6Ide6,phishing/malware campaign using headers fencing
+2026-11-05,url,https://haidzh.com/redirect/1DhY970,phishing/malware campaign using headers fencing
+2026-11-05,url,https://hctd365.com/vR4vzBzrXT.chiba.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://hhubby.com/forward/0B8AHJA,phishing/malware campaign using headers fencing
+2026-11-05,url,https://hzyilang.com/kvMj84gEKp.chiba-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://jinkaiwo.com/W1EDTDsC6n.hiroshima.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://jnjfn.com/archive/3qW3w37MuW,phishing/malware campaign using headers fencing
+2026-11-05,url,https://kuaisuqian.net/redirect/2o7PhJA58U,phishing/malware campaign using headers fencing
+2026-11-05,url,https://lgydr.com/order/gxzLzns,phishing/malware campaign using headers fencing
+2026-11-05,url,https://lhrdkdl.com/collection/9xr2ElK,phishing/malware campaign using headers fencing
+2026-11-05,url,https://luohubaool.com/redirect/7BOukMJ,phishing/malware campaign using headers fencing
+2026-11-05,url,https://lyyoufan.com/sSMWWIkB6v.yamagata.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://mandirikarpetu-jp.com/,phishing/malware campaign using headers fencing
+2026-11-05,url,https://mandirikarpetu-jp.com/api/customer/com-pending?customerId=u_56,phishing/malware campaign using headers fencing
+2026-11-05,url,https://mengzl.com/collection/1PO95O5uIw,phishing/malware campaign using headers fencing
+2026-11-05,url,https://miaothink.com/BZfZBPya6f.kochi-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://msbaozhuang.com/SXfFh1o7Qs.niigata-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://mydishisbom-jp.com,phishing/malware campaign using headers fencing
+2026-11-05,url,https://qindaoclub.com/checkout/1GHmhI5,phishing/malware campaign using headers fencing
+2026-11-05,url,https://quyinbao.com/article/0LVViW5qoi,phishing/malware campaign using headers fencing
+2026-11-05,url,https://rqwl.net/archive/7NF07yS,phishing/malware campaign using headers fencing
+2026-11-05,url,https://sdwyyz.com/redirect/1EyWlpP,phishing/malware campaign using headers fencing
+2026-11-05,url,https://serverbj.com/1wDEMUyROU.yokohama.com,phishing/malware campaign using headers fencing
+2026-11-05,url,https://shensoso.com/C1druQC80F.toyama.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://shunsheng56.com/Fm1VMnKh8b.wakayama.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://shyshk.com/catalog/8skb0sHZeE,phishing/malware campaign using headers fencing
+2026-11-05,url,https://sxcssyc.com/collection/33Ia,phishing/malware campaign using headers fencing
+2026-11-05,url,https://sxtrds.com/3zTbBFzhji.nagoya.com,phishing/malware campaign using headers fencing
+2026-11-05,url,https://szjpexpress.com/gFim43baxe.kitakyushu.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://szzpdz.com/7v4Ojxdigo.kumamoto-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://thefishguha-jp.com,phishing/malware campaign using headers fencing
+2026-11-05,url,https://tjatps.com/iKN2Z8AFbA.kurashiki.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://udbi.net/collection/0jeJPHe,phishing/malware campaign using headers fencing
+2026-11-05,url,https://wdvwkv.com/redirect/1114,phishing/malware campaign using headers fencing
+2026-11-05,url,https://wenhuaeducation.com/WrZom6KWbl.kumamoto-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://whyunxiaowei.com/collection/0NCft3u,phishing/malware campaign using headers fencing
+2026-11-05,url,https://wnbbr.com/archive/0bjwDu0,phishing/malware campaign using headers fencing
+2026-11-05,url,https://wrjpj.net/collection/4zbgryH,phishing/malware campaign using headers fencing
+2026-11-05,url,https://wrnmp.com/article/CHkc5fm,phishing/malware campaign using headers fencing
+2026-11-05,url,https://xidzt.com/checkout/2q68Gzi,phishing/malware campaign using headers fencing
+2026-11-05,url,https://xinshanyuan.net/collection/2wonTHM,phishing/malware campaign using headers fencing
+2026-11-05,url,https://xjzkkj.com/catalog/4oXEkMWEJo,phishing/malware campaign using headers fencing
+2026-11-05,url,https://xuanchuanzhanshi.com/yDhhtAZWoU.kitakyushu.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://yarlgs.com/emv6SQLgXR.yokohama.com,phishing/malware campaign using headers fencing
+2026-11-05,url,https://yingfengjijin.com/checkout/2EcTvVZ,phishing/malware campaign using headers fencing
+2026-11-05,url,https://ynxmj.com/CMEBRupgem.kochi-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://yuanjuedu.com/SsjRGkCbEE.niigata-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://zhongchouxuetang.com/MP9SdyeDSz.shizuoka-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://zhuyouh.com/checkout/aSSf3Ic5na,phishing/malware campaign using headers fencing
+2026-11-05,url,https://zpyangji.com/bhx9CRDa1Y.chiba-city.jp,phishing/malware campaign using headers fencing
+2026-11-05,url,https://zydhbkj.com/PLQORPdL5h.shizuoka-city.jp,phishing/malware campaign using headers fencing
