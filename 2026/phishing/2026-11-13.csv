@@ -1,0 +1,141 @@
+2026-11-12,email address,concierge@doughertydental.com,compromised vendor sender used for spear-phishing
+2026-11-12,domain,instance-x6k4g5-relay.screenconnect.com,screenconnect rmm relay infrastructure
+2026-11-12,domain,pdtooth.screenconnect.com,screenconnect rmm drive-by-download host
+2026-11-12,domain,u117729116.ct.sendgrid.net,sendgrid phishing redirect domain
+2026-11-12,url,https://u117729116.ct.sendgrid.net/ls/click?upn=u001.vS-2BbpC-2F5OcQlw3xc9v9zCzocEJjWkv-2BoCIlzbROt-2Fk1oOxuJntp2CS-2BcP3RBzDmJ2oHMs-2BJ2c-2Fi-2FxrMAz4Ju28PvmXuh8INPbqQ9oQXscKX0vHBpERZQ2lJ0yxpdtEoRGbVR1R8GpZzn3XjhEcqq-2BaY4I3MuvpZuOtBaeHQlZ8U-3D7H6j_IXUGJwXTo0m0gVDMwp05G7QPRz8-2FEVX361GX8XCGpV5OKOfw5tNrHiGeY0pZRQc-2Fp4HnTl7ZOIJbxZRUtsTbnitKuTBxEKjUfycMIckVPDGTES1i-2FMRVEHrs7wRBvLnKW8gYaxEbw9dyORBgEojEcEFcBsuEe39d36mvQrftYZaBppHl-2FYKknRoqbzCvh8G0kuabxV2f7AGqhrvUNth3a76T8r-2FackyWnLa7hQ9Y-2ByNlVlCDJZx8qQXmshhY7vLy-2B5C4zpqgMBkkF6viUYqHwewHZFah9gGQi04WweHnfd9KfAf9WSnKPfe4nUwzsI-2BMJuupPa84tnJ4hDRtNUywwLonykkLOxHRC2rVWxPAlmdjUlSgNNwh16cHVPmv4UXIMrNKJIZBGBBp8QrL69mLmcuzOMuL0aSBLzOegmgZG3izbN-2BJ-2BbQzrk6bpqmaMLe-2BYv480XRY5ATnYkE5P2kqgjVpnA9AG-2F1-2BrTB-2Fz2qSlGTkPCki2a-2FD1Jvj032R-2FuWAOhNfVXH-2Fr19jvSXzQ6Q2URBSPR1hNAhjouRaXXoJk8-2BwpVfBApjq6-2BT9Qz4yYXVPtgeeFTyX0Mbgf0uNR-2BAzqA-3D-3D,sendgrid redirect to rmm drive-by-download
+2026-11-12,url,https://pdtooth.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&c=Dougherty&c=&c=&c=&c=&c=&c=&c=,screenconnect rmm client drive-by-download
+2026-11-12,ip address,15.204.108.140,infrastructure associated with rmm drive-by-download
+2026-11-12,ip address,15.204.43.164,infrastructure associated with rmm drive-by-download
+2026-11-12,ip address,63.176.71.135,infrastructure associated with rmm drive-by-download
+2026-11-12,hash,076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560,screenconnect rmm drive-by-download payload
+2026-11-12,hash,efec76fd9ee341247b44ec256e76d8e79d315ef9f7e81d6ed06f520cd05995e8,screenconnect rmm drive-by-download payload
+2026-11-12,hash,f96b262515e99e94116df59f589b7076f96f05f5b82171e4b55b64d77784d573,screenconnect rmm drive-by-download payload
+2026-11-12,hash,09eddaead631db1074f9a2c272524d268dbd69fcd5ed2a920030082257f4fe68,screenconnect rmm drive-by-download payload
+2026-11-08,domain,40.93.xxx.xxx,phishing/malware campaign using social engineering
+2026-11-08,domain,contacts.read,phishing/malware campaign using geofencing
+2026-11-08,domain,files.read.all,phishing/malware campaign using geofencing
+2026-11-08,domain,files.readwrite.all,phishing/malware campaign using geofencing
+2026-11-08,domain,mail.read,phishing/malware campaign using geofencing
+2026-11-08,domain,mail.send,phishing/malware campaign using geofencing
+2026-11-08,domain,user.read,phishing/malware campaign using geofencing
+2026-11-08,email address,2531954@pnbhs.school.nz,phishing/malware campaign using social engineering
+2026-11-08,email address,actuacion@campoytecnologia.com.ar,phishing/malware campaign using geofencing
+2026-11-08,email address,expediente@chery.com.ar,phishing/malware campaign using geofencing
+2026-11-08,email address,expediente@vivint-solar.com,phishing/malware campaign using geofencing
+2026-11-08,email address,info@hostbook.help,phishing/malware campaign using social engineering
+2026-11-08,email address,info@intuitbilling.cloud,phishing/malware campaign using social engineering
+2026-11-08,email address,intuit@flightbridgeusa.com,phishing/malware campaign using social engineering
+2026-11-08,email address,intuit@qbcare-support.com,phishing/malware campaign using social engineering
+2026-11-08,email address,username@organization.tld,phishing/malware campaign using social engineering
+2026-11-08,url,https://120.50.167.72.host.secureserver.net/,phishing/malware campaign using geofencing
+2026-11-08,url,https://120.50.167.72.host.secureserver.net/outlookSegurels.php,phishing/malware campaign using geofencing
+2026-11-08,url,https://151.189.153.160.host.secureserver.net/,phishing/malware campaign using geofencing
+2026-11-08,url,https://189.77.148.132.host.secureserver.net/,phishing/malware campaign using geofencing
+2026-11-08,url,https://247.78.148.132.host.secureserver.net/,phishing/malware campaign using geofencing
+2026-11-09,domain,dntds.shop,phishing/malware campaign using compromised website
+2026-11-09,domain,msdc.workmeta-pages.workers.dev,phishing/malware campaign using interaction required redirector
+2026-11-09,domain,securetds.beer,phishing/malware campaign using compromised website
+2026-11-09,domain,sourflour.org,remcos malware distribution via clickfix
+2026-11-09,domain,tdssecure.beer,phishing/malware campaign using compromised website
+2026-11-09,domain,zhenpinhui.net,phishing/malware campaign using geofencing
+2026-11-09,email address,kbplr@kbplr.1688qiming.com,phishing/malware campaign using geofencing
+2026-11-09,email address,lyla.naboulsi@ldry.com,phishing/malware campaign using interaction required redirector
+2026-11-09,email address,noreply@emails.thepalm.com,phishing/malware campaign using interaction required redirector
+2026-11-09,email address,service.americanexpress.com@4i0083.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@4i0083.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@d8m3ak.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@d8m3ak.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@g0bygy.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@g0bygy.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@lnjj30.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@lnjj30.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@m42y53.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@m42y53.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@qghw8g.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@qghw8g.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@r2d36k.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@r2d36k.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@rwyu4b.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@rwyu4b.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@sgp5tt.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@sgp5tt.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,service.americanexpress.com@w1x9zy.info,phishing/malware campaign using geofencing
+2026-11-09,email address,service.americanexpress.com@w1x9zy.info,phishing/malware campaign using headers fencing
+2026-11-09,email address,spihm@spihm.jianfeishibai.com,phishing/malware campaign using geofencing
+2026-11-09,email address,support@dewarmsteweek.be,phishing/malware campaign using geofencing
+2026-11-09,email address,tpnnw@tpnnw.1688qiming.com,phishing/malware campaign using geofencing
+2026-11-09,email address,zjmom@zjmom.jianfeishibai.com,phishing/malware campaign using geofencing
+2026-11-09,email address,zvold@zvold.jianfeishibai.com,phishing/malware campaign using geofencing
+2026-11-09,hash,19b86e072fec59161c47d50ad7c1820ab7de2fd4371d3b804b011be8d67d00fb,phishing/malware campaign using compromised website
+2026-11-09,hash,1e0a8824261e3edb36d12fd5ce659cbb3989d4470809d2310cc56cd47da53555,phishing/malware campaign using compromised website
+2026-11-09,hash,2ae729e49d72ef59c195222493e2f97b1d451f04b91d346bf71869794cf50c1b,phishing/malware campaign using compromised website
+2026-11-09,hash,2c5d740b5b4d11050407f412f10a8294bcf982571c0a48a4747c335c1c31d1ac,phishing/malware campaign using geofencing
+2026-11-09,hash,61765caa012cfd8fa6cbdab4f3c55d61dff4efc7dd9647e2d11ee3253b1e01f4,phishing/malware campaign using compromised website
+2026-11-09,hash,6270f38bdf27aebb108331a484220a8bc0b9a1e6a2c4bba6dad89a2f3665bca5,phishing/malware campaign using compromised website
+2026-11-09,hash,7aafb3804a9049cc9dffa594d2dab626494ac16ee9dae01d25d2cb745f4bc9a5,phishing/malware campaign using compromised website
+2026-11-09,hash,99318b4d83850f34b35456c75837e3a360d532f679e927d4d5b86bf5d802edaf,phishing/malware campaign using compromised website
+2026-11-09,hash,e4dfd6b5221baec8f13bc55a53599e3f4d20970b8bb6e7cba4f9c1c0cf10a586,phishing/malware campaign using compromised website
+2026-11-09,ip address,178.16.53.137,phishing/malware campaign using compromised website
+2026-11-09,ip address,37.72.140.76,phishing/malware campaign using compromised website
+2026-11-09,ip address,43.165.128.98,phishing/malware campaign using geofencing
+2026-11-09,ip address,43.167.124.253,phishing/malware campaign using geofencing
+2026-11-09,ip address,95.129.234.12,phishing/malware campaign using compromised website
+2026-11-09,url,http://158.94.211.92/st1k23g4bkshdfiyusdfs/,phishing/malware campaign using compromised website
+2026-11-09,url,http://158.94.211.92/std/?sid=1786345977679-p8ujdkti,phishing/malware campaign using compromised website
+2026-11-09,url,https://1ecln41v.register-rsvp.com/,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://1ecln41v.register-rsvp.com/?action=beacon,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://1ecln41v.register-rsvp.com/?msingest=1,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://1ecln41v.register-rsvp.com/?msst=br_9a10f6271a9b233814a2,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://browser-verify-codes.com/exec/v/my/1[Timestamp,phishing/malware campaign using compromised website
+2026-11-09,url,https://c.gle/AGSJxQwHYhyGffBjep2aOS7OE3ZVK8j6oqlbbOwSfziYM15zLr4HorOJtTMqvj10Bvu8iNJwRyXch9OltFY2wNkAqnVzrge76zmBiCJU3Yxu5y0X0B4t3KplID91TkEw9j-emeK8RhvEm-IBjxUiJvaKhSYJ,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://cdn.coredelivr.com/mpackage.js,phishing/malware campaign using compromised website
+2026-11-09,url,https://cdn.quickdelivr.com/mpackage.js?ver=d9d2769a9ef869122d9b73f1bb026465,phishing/malware campaign using compromised website
+2026-11-09,url,https://checkingrayid.com/exec/v/my/1[Timestamp,phishing/malware campaign using compromised website
+2026-11-09,url,https://checkingrayid.com/my?sid=1794219498910-99nyeinf,phishing/malware campaign using compromised website
+2026-11-09,url,https://checkvbrowsenterprise.com/exec/v/std/1[Timestamp,phishing/malware campaign using compromised website
+2026-11-09,url,https://checkvbrowsenterprise.com/std?sid=1792485284237-d7ukj7nq,phishing/malware campaign using compromised website
+2026-11-09,url,https://claude.register-eventrsvp.com,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://claude.register-rsvp.com/,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://click.lnyfe.com/?qs=ABp7ImQiOjUwNTgsInQiOjIzMDksInMiOjEx,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://clouddelivry.com/?callback=handleCmdCheck_1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://clouddelivry.com/std/?sid=1791229355566-xmpe1eh9,phishing/malware campaign using compromised website
+2026-11-09,url,https://cloudeliveryenterprise.com/?sid=1788763594645-3r3cxrp3,phishing/malware campaign using compromised website
+2026-11-09,url,https://cloudenterprise26.com/std/?sid=1787561145125-hv8kzkng,phishing/malware campaign using compromised website
+2026-11-09,url,https://continue-to-event.claudewebinnar.com/?dkENsbQXxvY=cnFubA==,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://cqlszj.com/captcha/go/a675cb14060d6d4ecfe0cc240ef2d537,phishing/malware campaign using geofencing
+2026-11-09,url,https://cqlszj.com/open/gRZaHvJ,phishing/malware campaign using geofencing
+2026-11-09,url,https://digitalenterprise2026.com/?callback=handleCmdCheck_1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://dntds.shop/jsrepo?rnd=0.7589381677397447&ts=1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://dntds.shop/teamrepo?rnd=bvniar4l&ts=1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://electricauto-jp.com,phishing/malware campaign using geofencing
+2026-11-09,url,https://electricauto-jp.com/api/customer/submit,phishing/malware campaign using geofencing
+2026-11-09,url,https://glucopril.storage.googleapis.com/e74170207b5d41.html,phishing/malware campaign using geofencing
+2026-11-09,url,https://goeuw3cju5m6bug2nurlyc76va0ythfy.lambda-url.ap-northeast-1.on.aws/SMBC-New,phishing/malware campaign using geofencing
+2026-11-09,url,"https://microsoft.com/devicelogin,",phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://msdc.workmeta-pages.workers.dev/,phishing/malware campaign using interaction required redirector
+2026-11-09,url,https://mytds1029380.com/jsrepo?rnd=klzle1f3&ts=1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://peakdevelopment-jp.com/,phishing/malware campaign using geofencing
+2026-11-09,url,https://polderandlimestone.com/alias/acl-server?nmP1bDwe,remcos malware distribution via clickfix
+2026-11-09,url,https://polderandlimestone.com/alias/identity-server.js,remcos malware distribution via clickfix
+2026-11-09,url,https://polderandlimestone.com/alias/profile-html.js?18e0d7e26898181a,remcos malware distribution via clickfix
+2026-11-09,url,https://securetds.beer/std,phishing/malware campaign using compromised website
+2026-11-09,url,https://senterprise2026.com/?callback=handleCmdCheck_1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://simpletdsystem.com/jsrepo?rnd=64l4bm6c&ts=1[Timestamp1,phishing/malware campaign using compromised website
+2026-11-09,url,https://sjzehongdiren-jp.com/,phishing/malware campaign using geofencing
+2026-11-09,url,https://sourflour.org/meta.google.com,remcos malware distribution via clickfix
+2026-11-09,url,https://storage-department.storage.googleapis.com/b309fc4b35ee4f.html,phishing/malware campaign using geofencing
+2026-11-09,url,https://storage-department.storage.googleapis.com/e203f907c8bc46.html,phishing/malware campaign using geofencing
+2026-11-09,url,https://storage.googleapis.com/jufhvgfkm/l.html,phishing/malware campaign using geofencing
+2026-11-09,url,https://storage.googleapis.com/mnsfdtr/2.html,phishing/malware campaign using geofencing
+2026-11-09,url,https://td910240s.com/std,phishing/malware campaign using compromised website
+2026-11-09,url,https://tdssecure.beer/my,phishing/malware campaign using compromised website
+2026-11-09,url,https://www.awakeserver.com/5CK71H5/27KQBZNB/?source_id=email&sub1=ibrahim&sub2=4Nov&sub3=SF2,phishing/malware campaign using geofencing
+2026-11-10,domain,nelr.click,phishing/malware campaign using interaction required redirector
+2026-11-10,email address,fidelityinvestmentsviadocusign@ucla.edu,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://live.nelr.click/Me.htm?v=3,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://login.nelr.click/@812JoqA4pg/init,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://login.nelr.click/_/auth-check,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://login.nelr.click/_/kmsi-ready,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://shre-doc-ycm17ql3bp6h.s3.dualstack.us-east-1.amazonaws.com/index.html,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://sites.google.com/flyvgoo.com/ornnyhnd2jt89rm5qvyxvn6emybt5g/home/fidelity-investments,phishing/malware campaign using interaction required redirector
+2026-11-10,url,https://www.google.com/share.google?q=Z6mqE9MvGLvVe0JvB,phishing/malware campaign using interaction required redirector
