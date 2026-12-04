@@ -1,0 +1,280 @@
+date,ioc_type,ioc,description
+2026-11-18,email address,egsgwwgstwqgtsgdydgajz928@gmail.com,toad phishing lure from gmail-hosted sender
+2026-11-16,email address,sylvesterwhittingtone520@gmail.com,toad phishing lure impersonating hr performance review
+2026-11-16,email address,carolinakserenity@gmail.com,toad phishing lure using invoice/billing theme
+2026-11-15,email address,8ckhwhpk0vr2@kanagata-sinbun.com,phishing/malware campaign using headers fencing
+2026-11-15,email address,annika@hakko-shikaku.com,phishing/malware campaign using geofencing
+2026-11-15,email address,jenica@splaning-japan.com,phishing/malware campaign using geofencing
+2026-11-15,email address,jerrold@okanemochi-gorilla.com,phishing/malware campaign using geofencing
+2026-11-15,email address,ross@cat-group.jp,phishing/malware campaign using geofencing
+2026-11-15,email address,voz3wij1z5n@kanagata-sinbun.com,phishing/malware campaign using headers fencing
+2026-11-15,email address,win-rjeo@packages.qfcas.com,phishing/malware campaign using geofencing
+2026-11-15,email address,win-rjeo@parcel.qfcas.com,phishing/malware campaign using geofencing
+2026-11-15,email address,win-rjeo@support.qfcas.com,phishing/malware campaign using geofencing
+2026-11-15,email address,zti@xjysny.com,phishing/malware campaign using headers fencing
+2026-11-15,hash,991ccb52eb91e743ee817c43ee3e8a05087b58c7a2c4114ba28223a67d1ce0be,phishing/malware campaign using geofencing
+2026-11-15,ip address,172.86.88.7,phishing/malware campaign using headers fencing
+2026-11-15,ip address,43.165.130.83,phishing/malware campaign using geofencing
+2026-11-15,ip address,43.167.157.13,phishing/malware campaign using headers fencing
+2026-11-15,url,https://ac6e90c0x1xkz1.s3.ap-northeast-3.amazonaws.com/SMBC-Vpass.apk,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/afire,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/await,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/cottonwood,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/creamy,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/crockery,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/crossarm,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/crucify,phishing/malware campaign using geofencing
+2026-11-15,url,https://canvas.tvqhcu.asia/expository,phishing/malware campaign using geofencing
+2026-11-15,url,https://clubatlantico-jp.com,phishing/malware campaign using geofencing
+2026-11-15,url,https://doraholdings-jp.com/,phishing/malware campaign using geofencing
+2026-11-15,url,https://doraholdings-jp.com/api/crypto/key?customerId=u_rdku0t5mmoomwj6yje9,phishing/malware campaign using geofencing
+2026-11-15,url,https://doraholdings-jp.com/api/render/verify-custom-captcha,phiashing/malware campaign using geofencing
+2026-11-15,url,https://frozen.vfdsaz.asia/NmSWcgGq/,phishing/malware campaign using geofencing
+2026-11-15,url,https://gtalentines.com/smbcss0.png[Abused,phishing/malware campaign using geofencing
+2026-11-15,url,https://gtalentines.com/xaonebchangca.png[Abused,phishing/malware campaign using geofencing
+2026-11-15,url,https://jxd4r27gkdymnkxzi7omuem3li0tquhf.lambda-url.ap-northeast-3.on.aws/SMBC-Vpass,phishing/malware campaign using geofencing
+2026-11-15,url,https://mulgfication.com/1FIQjfQy5j.sendai.jp,phishing/malware campaign using headers fencing
+2026-11-15,url,https://pofga.com/click/8Hwicv3,phishing/malware campaign using geofencing
+2026-11-15,url,https://qdwez.com/sale/5uh6g5p,phishing/malware campaign using geofencing
+2026-11-15,url,https://qfcas.com/release/mfilo8E,phishing/malware campaign using geofencing
+2026-11-15,url,https://robin.osaqwe.asia/NmSWcgGq/,phishing/malware campaign using geofencing
+2026-11-15,url,https://robin.osaqwe.asia/api/gateway/fish_ws,phishing/malware campaign using geofencing
+2026-11-15,url,https://sites.google.com/view/coral-summit-wind-261116-p6n2,phishing/malware campaign using headers fencing
+2026-11-15,url,https://sites.google.com/view/silver-meadow-dawn-261116-r9t5,phishing/malware campaign using headers fencing
+2026-11-15,url,https://sites.google.com/view/willow-harbor-mist-261116-k3v8,phishing/malware campaign using headers fencing
+2026-11-15,url,https://swift.ysuiwj.asia/gather,phishing/malware campaign using geofencing
+2026-11-15,url,https://swift.ysuiwj.asia/spidery,phishing/malware campaign using geofencing
+2026-11-15,url,https://watchstudies-jp.com/,phishing/malware campaign using geofencing
+2026-11-15,url,https://www.ganleyscatholicschools.com/tdnf,phishing/malware campaign using headers fencing
+2026-11-16,domain,msi5cba.tmp,screenconnect malware distribution via msi
+2026-11-16,domain,msi675a.tmp,screenconnect malware distribution via vbs
+2026-11-16,domain,msi73bd.tmp,screenconnect malware distribution via msi
+2026-11-16,domain,msi8497.tmp,screenconnect malware distribution via msi
+2026-11-16,domain,organizationname.tld,phishing/malware campaign using ta0006 credential access
+2026-11-16,domain,relay.msgfdoio.store,screenconnect malware distribution via vbs
+2026-11-16,domain,screenconnect.clientinstalleractions.checkmsifilename,screenconnect malware distribution via msi
+2026-11-16,domain,screenconnect.clientinstalleractions.checkmsimotw,screenconnect malware distribution via msi
+2026-11-16,domain,screenconnect.clientinstalleractions.fixupservicearguments,screenconnect malware distribution via msi
+2026-11-16,domain,screenconnect.clientinstalleractions.fixupservicearguments,screenconnect malware distribution via vbs
+2026-11-16,domain,screenconnect.installeractions,screenconnect malware distribution via msi
+2026-11-16,domain,screenconnect.installeractions,screenconnect malware distribution via vbs
+2026-11-16,domain,user.name,phishing/malware campaign using ta0006 credential access
+2026-11-16,email address,americanexpress-japan@aczago.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@jqjrhd.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@qvfghb.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@rglwbi.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@rlfyjt.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@sjcfty.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@xujbzv.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,americanexpress-japan@xwkang.asia,phishing/malware campaign using headers fencing
+2026-11-16,email address,donot-reply@mail.beehiiv.com,screenconnect malware distribution via vbs
+2026-11-16,email address,dse_na2@docusign.net,phishing/malware campaign using ta0006 credential access
+2026-11-16,email address,noreply@amazon.com,phishing/malware campaign using social engineering
+2026-11-16,email address,social.security@servermail.com,screenconnect malware distribution via msi
+2026-11-16,hash,10c0ba7f9254e421bd6d92a4bfac8b748962250c13fa4f74eb5c170eec923668,screenconnect malware distribution via vbs
+2026-11-16,hash,48e4e4604261d02de4147afcd89a0808,screenconnect malware distribution via msi
+2026-11-16,hash,4e446bd5b9e6a73ad3823666c39d0a74,screenconnect malware distribution via msi
+2026-11-16,hash,52feef22a532a91792caefef70369d6ebc73edf2,screenconnect malware distribution via msi
+2026-11-16,hash,531ace6e94bbdcc4cb4d747759da6cda611e8f10a2a30d590fc12aa553e08643,screenconnect malware distribution via msi
+2026-11-16,hash,6810027547b15543a2ececbead283741,screenconnect malware distribution via vbs
+2026-11-16,hash,6a109df907bec58e81db0c0aee7a6654,screenconnect malware distribution via vbs
+2026-11-16,hash,6e921b25501b9a4d076f079645b495a2,screenconnect malware distribution via vbs
+2026-11-16,hash,73f06d1e0babf1920f06d3c8ea11f222c1cfb8dc,screenconnect malware distribution via vbs
+2026-11-16,hash,9b986a520148138e8023cf7a5e999b34,screenconnect malware distribution via vbs
+2026-11-16,hash,a0f7af6f0a5f3f63a04c5f14d9bb90e1bcec0f9571d2e26d64960c7e020bd1ac,screenconnect malware distribution via vbs
+2026-11-16,hash,d1a6d995844a8c798328f946c434693eb988f8a2d94491b79e50e407a438fd01,screenconnect malware distribution via vbs
+2026-11-16,hash,d24ef41f48f7ffc94526e050c69a5813,screenconnect malware distribution via msi
+2026-11-16,hash,f0b5079024b13b49bebe958266034a33,screenconnect malware distribution via vbs
+2026-11-16,hash,fa19256554f9431d16a4bae34a1154cd,screenconnect malware distribution via msi
+2026-11-16,url,https://acrobat,screenconnect malware distribution via vbs
+2026-11-16,url,https://acrobaticsigndocus.online/c98e743d8497,screenconnect malware distribution via vbs
+2026-11-16,url,https://aexpressliewsist.a4ks0cy0.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://aexshorthoeod.cut68d.info/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxchancatio.etywlt.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxcupence.ymvvlu.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxfantic.nmnuqe.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxgsimple.fkphpd.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxguywise.guyftw.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxitemial.flwueu.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxnovendec.ajrdap.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxphiate.ijwgyw.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxpolemate.zxrzyf.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxpoonade.hcrrcp.asia/2ymmlo/hepesia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxquotatory.psautk.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxroborlocal.nijayb.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxrogfewor.kfdzod.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxsendacious.empuky.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxtalkular.osuwrh.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxtauric.aoqwox.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxtivityent.qcbjxu.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://amerepxwhole.iugieo.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americcor.atvlyw.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americfidery.ixnrxf.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americfutureal.nbkznq.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americgirleous.gcwlyu.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americgirleous.gvecfi.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americhospit.ezylzm.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americicosureet.jgpjik.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americidea.gipkrt.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americnictain.kdrwvc.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americpleurant.ebcrvy.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americtim.dypxmp.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americulo.dksecq.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americvoxe.jpqwya.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://americworlddom.gdlgtk.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://apextrusshl.com/?auth2=GnaumyUwUbih-v2Hhu-CuAaeC3e2AVMJ,phishing/malware campaign using ta0006 credential access
+2026-11-16,url,https://apextrusshl.com/common/handlers/watson,phishing/malware campaign using ta0006 credential access
+2026-11-16,url,https://d16kukqvfwdwao.cloudfront.net/?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d18ljh0fqzwced.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d1fy6bi7w2a5a6.cloudfront.net/?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d1iitie2sc0o2e.cloudfront.net/?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d1t0y44clmni6x.cloudfront.net/?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d1upubd8dxk9g8.cloudfront.net/?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d2gcatq55edel1.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d2oq1gx9on9b6g.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d2sh1bej2c0tks.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d30vbsr5wlxozk.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d39l8vmxjtdmhn.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d3a3msf29gcx9i.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d3hcxz42wcdttr.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d3ocgieiomla1t.cloudfront.net/?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d3q8y8zg4zduts.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d4dv6l3hwqv8r.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d6ova71injjhw.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://d9k7c8mj65lfg.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://db993scvhj8ny.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://dixp48viilm8w.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://dn0r8rvenbur8.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://dnjv7hfy63zre.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://docsend.com/view/bntwb9gz87et95gh,screenconnect malware distribution via msi
+2026-11-16,url,https://duboytvlz1kxz.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://dupjxzivr7xds.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://dve5zgt510n46.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://dwx6oyjbuox8d.cloudfront.net?phone=+1-888-902-2787,phishing/malware campaign using social engineering
+2026-11-16,url,https://eamericanexpbuter.fpxohs.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpellot.dwvfuu.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpgency.didzxx.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexplyish.cmemzk.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpprimatic.cohbkt.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpsoety.dvqupv.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpstulti.cbnbyf.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexptendice.ekpzuz.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexptorrel.dsyxeq.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpwallesque.dgyfvg.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpwallesque.dgyfvg.asia/stream/live,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamericanexpzygty.debcwn.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpenoou.a4mkgkwo.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpment.a46q2sew.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpshelpal.a4gi2q84.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpsourc.a4nxbpvv.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpun.a4a4im2o.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpun.a4vfrlz9.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://eamrnexpviorfic.a4wu24aq.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericablea.xmydxd.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericcephalaire.cmeckt.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericchoolature.042ggss.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericdebateular.vjhvd.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericgrandish.33xv593.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamerichistriance.rotkrb.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericholdile.vdbhh.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericholdile.xnvbh.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericlwaysical.phmwlo.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericplodmot.zblfr.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericraette.t9l1frv.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericsophoee.eikxxk.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericstling.ahxyxc.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamerictalkeur.nhsoro.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericuxoron.zlbxx.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://kaiamericwaterible.aeseil.asia/2ymmlo/hepe,phishing/malware campaign using headers fencing
+2026-11-16,url,https://login.live.com/Me.htm?v=3[Abused,phishing/malware campaign using ta0006 credential access
+2026-11-16,url,https://m.media-amazon.com/images/G//BISS/B2B/pdfs/Pay_by_Invoice-UserGuide-041218._CB1543934983_.pdf,screenconnect malware distribution via vbs
+2026-11-16,url,https://m.media-amazon.com/images/G/01/BISS/B2B/pdfs/Pay_by_Invoice-UserGuide-041218._CB1543934983_.pdf,screenconnect malware distribution via vbs
+2026-11-16,url,https://pixeldr,screenconnect malware distribution via vbs
+2026-11-16,url,https://rushmean.apextrusshl.com/_ab/c/v?seed=1794992158.d5d96d859b297880a6114462588b7dfd1269701a9faeb3e774d745c14726946a&nonce=7771&r=%2Fmini,phishing/malware campaign using ta0006 credential access
+2026-11-16,url,https://rushmean.apextrusshl.com/mini,phishing/malware campaign using ta0006 credential access
+2026-11-16,url,https://sites.google.com/spgpackaglng.com/copyoftime-sheet/home,phishing/malware campaign using ta0006 credential access
+2026-11-16,url,https://tinyurl.com/jpujt7df,screenconnect malware distribution via vbs
+2026-11-17,email address,announce@announce24.markpoirierdop.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce27.markpoirierdop.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce34.markpoirierdop.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce35.markpoirierdop.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce36.wuxibxy.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce38.wuxibxy.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce40.markpoirierdop.com,phishing/malware campaign using geofencing
+2026-11-17,email address,announce@announce40.wuxibxy.com,phishing/malware campaign using geofencing
+2026-11-17,email address,is@cocolable.co.jp,phishing/malware campaign using captcha
+2026-11-17,email address,no-jp-frenwi@center66.wgcsf.com,phishing/malware campaign using captcha
+2026-11-17,email address,no-jp-frenwi@refund.grmbf.com,phishing/malware campaign using captcha
+2026-11-17,email address,no-jp-frenwi@verify.frntx.com,phishing/malware campaign using captcha
+2026-11-17,hash,4727436e7ffbb3b534574f9d1acbfb84f4ad7477100df8a45cd6124fd190489d,phishing/malware campaign using captcha
+2026-11-17,hash,c0330d8bafef2780e820d10cf81b80c46a87331e18e662c463c85876ef8cce03,phishing/malware campaign using captcha
+2026-11-17,url,https://americancocktailshow.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://antifipdiary.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://aoogn.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://baz2d0hwatxftsv.s3.ap-northeast-3.amazonaws.com/SMBC-CARD.apk,phishing/malware campaign using captcha
+2026-11-17,url,https://bfiop.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://bhakn.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://datingsitesforolderpeople.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://gcmor.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://georgesonsprinters.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://hybih.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://jmachmerfinearts.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://kdeeh.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://koreatownrestaurants.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://lsibi.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://ltvtl.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://mbajw.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://meyif.com/toop-jp-FMhcmDON,phishing/malware campaign using captcha
+2026-11-17,url,https://phonebookofbarranquilla.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://powermonitoring-jp.com/api/customer/com-pending?customerId=u_5xe,phishing/malware campaign using captcha
+2026-11-17,url,https://powermonitoring-jp.com/smbxkgnhsapp,phishing/malware campaign using captcha
+2026-11-17,url,https://shelondouglasunlimited.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://sqlyt.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://srtlnm.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://suncoastflowers.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://virginiagovernorshouse.com/ana-point-promotianc,phishing/malware campaign using geofencing
+2026-11-17,url,https://zsjtymyf5kqjxlg2f7ixxqjqby0kiiqx.lambda-url.ap-northeast-3.on.aws/SMBC-CARD,phishing/malware campaign using captcha
+2026-11-18,domain,github.io,phishing/malware campaign using legitimate service abuse
+2026-11-18,domain,organizationname.tld,phishing/malware campaign using legitimate service abuse
+2026-11-18,email address,aislynn@simpletk202.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,brief@brief.yhyjk.net,phishing/malware campaign using headers fencing
+2026-11-18,email address,clarity@hiraya-good.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,flag@flag.niupixi.net,phishing/malware campaign using headers fencing
+2026-11-18,email address,garland@ninomiyasangyo.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,irene@beyonds-inc.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,jude@kumano-forest-style.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,mei@aip-research.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,milena@dh-g.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,ron@6vocale.com,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,email address,user.name@organizationname.tld,phishing/malware campaign using legitimate service abuse
+2026-11-18,email address,visa@visa.yhyjk.net,phishing/malware campaign using headers fencing
+2026-11-18,hash,c38aa62d4e4ed0f58e2ef7734ab37b1e92bfe1f23758e63f6ca472aa4ea5a50f,phishing/malware campaign using headers fencing
+2026-11-18,url,https://cloud.fulqhj.asia/elbow,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://compass.dodoshang.com/nullstellensatz,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://corporateair-jp.com/,phishing/malware campaign using headers fencing
+2026-11-18,url,https://crystal.fssayl.info/highroad,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://drift.cy53pi.info/octahedra,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://ehq4ifn2p66orspapii76ook4e0fidjw.lambda-url.ap-northeast-1.on.aws/ANA-points,phishing/malware campaign using headers fencing
+2026-11-18,url,https://fanbanji.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://finance23.github.io/avail/#,phishing/malware campaign using legitimate service abuse
+2026-11-18,url,https://glass.htietz.asia/electroencephalography,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://golden.fdo4w.info/adjective,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://humble.chianticafe.com/electrophoresis,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://jaow.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://kerrleathers-jp.com,phishing/malware campaign using headers fencing
+2026-11-18,url,https://kerrleathers-jp.com/api/customer/com-pending?customerId=u_97ypz,phishing/malware campaign using headers fencing
+2026-11-18,url,https://kitten.nvthii.asia/industrious,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://niupixi.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://olive.hruofp.asia/aluminate,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://qycy.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://shbintl.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://shell.jsaqwe.asia/kDPYKWmt/,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://storm.hkdgmo.asia/api/gateway/fish_ws,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://storm.hkdgmo.asia/kDPYKWmt/,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://submit-form.com/J90hOnZC9,phishing/malware campaign using legitimate service abuse
+2026-11-18,url,https://suyuyq.com/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://vortex.ou492p.info/thoughtful,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://whisper.jfgjh.info/vivacity,phishing/malware campaign using cofish_ws phishing kit
+2026-11-18,url,https://xyqq.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://yhyjk.net/mrrurejP,phishing/malware campaign using headers fencing
+2026-11-18,url,https://zu1zngj232zky.s3.ap-northeast-1.amazonaws.com/ANA-points.apk,phishing/malware campaign using headers fencing
