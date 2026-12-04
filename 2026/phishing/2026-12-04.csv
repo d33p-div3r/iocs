@@ -1,0 +1,198 @@
+date,ioc_type,ioc,description
+2026-12-03,email address,lila.west@theunduitai.com,suspicious sender from newly registered low-reputation domain
+2026-12-03,url,https://unduit5.my.salesforce.com/servlet/servlet.ImageServer?oid=00D5j00000Crs4g&esid=018Q900001HQcO8&from=ext,saas abuse (salesforce) tracking pixel for recon
+2026-11-29,domain,betterupcoaching-catherine.workers.dev,phishing/malware campaign using device code phishing
+2026-11-29,domain,organizationname.tld,phishing/malware campaign using device code phishing
+2026-11-29,domain,pathoflifeinterior.click,phishing/malware campaign using device code phishing
+2026-11-29,domain,user.name,phishing/malware campaign using device code phishing
+2026-11-29,email address,afzvz@afzvz.jinzebxg.com,phishing/malware campaign using headers fencing
+2026-11-29,email address,billing@protiviti.team,phishing/malware campaign using multi persona phishing (mpp)
+2026-11-29,email address,dse_na2@docusign.net,phishing/malware campaign using device code phishing
+2026-11-29,email address,mail@inboxlitt.com,phishing/malware campaign using multi persona phishing (mpp)
+2026-11-29,email address,n.neroda@runoagro.com,phishing/malware campaign using multi persona phishing (mpp)
+2026-11-29,email address,user.name@organizationname.tld,phishing/malware campaign using device code phishing
+2026-11-29,email address,yvonne@pay-protiviti.com,phishing/malware campaign using multi persona phishing (mpp)
+2026-11-29,hash,1c8075be5704a60e74b71469cadc27166f5fe744d4d48368c6caf38296712edd,phishing/malware campaign using headers fencing
+2026-11-29,hash,d948103ee3af75d45e32b10aabce68b3a441501f037d3d85e6dd08c5c54eb692,phishing/malware campaign using headers fencing
+2026-11-29,ip address,43.133.217.62,phishing/malware campaign using headers fencing
+2026-11-29,ip address,43.167.236.187,phishing/malware campaign using headers fencing
+2026-11-29,ip address,95.133.231.20,phishing/malware campaign using device code phishing
+2026-11-29,url,https://565qp.com/diDLIZnI0F.market,phishing/malware campaign using headers fencing
+2026-11-29,url,https://cgs04fkix1kr.s3.ap-northeast-1.amazonaws.com/TEPCO.apk,phishing/malware campaign using headers fencing
+2026-11-29,url,"https://microsoft.com/devicelogin,",phishing/malware campaign using device code phishing
+2026-11-29,url,https://mvu4sqv2w6dipoe2sqgjh6qsu40ckdty.lambda-url.ap-northeast-1.on.aws/TEPCO,phishing/malware campaign using headers fencing
+2026-11-29,url,https://necq1nbn794rk.s3.ap-northeast-1.amazonaws.com/TEPCO.apk,phishing/malware campaign using headers fencing
+2026-11-29,url,https://newg.betterupcoaching-catherine.workers.dev/,phishing/malware campaign using device code phishing
+2026-11-29,url,https://ondedrive.betterupcoaching-catherine.workers.dev/,phishing/malware campaign using device code phishing
+2026-11-29,url,https://onedrivez.betterupcoaching-catherine.workers.dev/,phishing/malware campaign using device code phishing
+2026-11-29,url,https://qufeixiang.com/sNbhfmDORF.ws,phishing/malware campaign using headers fencing
+2026-11-29,url,https://redemfitnesso.com/,phishing/malware campaign using headers fencing
+2026-11-29,url,https://sites.google.com/sdamechanicals.com/file556697/home,phishing/malware campaign using device code phishing
+2026-11-29,url,https://sites.google.com/sdamechanicals.com/paymentform/home,phishing/malware campaign using device code phishing
+2026-11-29,url,https://sites.google.com/sdamechanicals.com/settlementform/home,phishing/malware campaign using device code phishing
+2026-11-29,url,https://swzlqtpdvxy44z7sgliqh54fai0vwylr.lambda-url.ap-northeast-1.on.aws/TEPCO,phishing/malware campaign using headers fencing
+2026-11-29,url,https://sys5.pathoflifeinterior.click/api/init_device_flow,phishing/malware campaign using device code phishing
+2026-11-29,url,https://sys5.pathoflifeinterior.click/api/lure/track,phishing/malware campaign using device code phishing
+2026-11-29,url,https://sys5.pathoflifeinterior.click/api/poll_token?flow_id=0ov46Ag-ddMHgtEv91JEVDSeil2y6AjTRv8t8NvA8ig&template_key=onedrive,phishing/malware campaign using device code phishing
+2026-11-30,domain,127701.crdownload,screenconnect malware distribution via bat
+2026-11-30,domain,280942.crdownload,screenconnect malware distribution via bat
+2026-11-30,domain,524690.crdownload,screenconnect malware distribution via bat
+2026-11-30,domain,948750.crdownload,screenconnect malware distribution via bat
+2026-11-30,domain,burn.runonce,screenconnect malware distribution via bat
+2026-11-30,domain,dntds.shop,phishing/malware campaign using drive-by compromise
+2026-11-30,domain,io.file,screenconnect malware distribution via bat
+2026-11-30,domain,match.groups,screenconnect malware distribution via bat
+2026-11-30,domain,match.success,screenconnect malware distribution via bat
+2026-11-30,domain,securetds.beer,phishing/malware campaign using drive-by compromise
+2026-11-30,domain,tdssecure.beer,phishing/malware campaign using drive-by compromise
+2026-11-30,email address,136673150130@depedmarikina.ph,"phishing/malware campaign, technique unspecified"
+2026-11-30,email address,antonio.158429@edu.smevr.com.br,"phishing/malware campaign, technique unspecified"
+2026-11-30,email address,frame@frame.zhzymr.com,phishing/malware campaign using headers fencing
+2026-11-30,email address,full@full.zhzymr.com,phishing/malware campaign using headers fencing
+2026-11-30,email address,info@windstream.com,screenconnect malware distribution via executable
+2026-11-30,email address,root@root.zhzymr.com,phishing/malware campaign using headers fencing
+2026-11-30,email address,spin@spin.zhzymr.com,phishing/malware campaign using headers fencing
+2026-11-30,email address,support@zenledgerr.io,screenconnect malware distribution via bat
+2026-11-30,email address,vibe@vibe.zhzymr.com,phishing/malware campaign using headers fencing
+2026-11-30,hash,0b6b6b9b750830e0f6713361d2668385802bab8d419e159859e17aca29f8626b,screenconnect malware distribution via bat
+2026-11-30,hash,19b86e072fec59161c47d50ad7c1820ab7de2fd4371d3b804b011be8d67d00fb,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,1e0a8824261e3edb36d12fd5ce659cbb3989d4470809d2310cc56cd47da53555,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,29a068286d6f8b78f9460e614ce58777,screenconnect malware distribution via bat
+2026-11-30,hash,2ae729e49d72ef59c195222493e2f97b1d451f04b91d346bf71869794cf50c1b,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,3004ba8891fba89b9c7e62f7c8bda7d2cb131e5aadb1a11f20ed18aa9c6f0a7f,screenconnect malware distribution via bat
+2026-11-30,hash,31de410a171e581e1fe3f76179de929d3e96a35cdb0860661d76d8b0d65d9512,screenconnect malware distribution via executable
+2026-11-30,hash,5eaa80ea02606ca8266245648a50e2b41b3fb502635de32461c5b1ce576a837d,screenconnect malware distribution via bat
+2026-11-30,hash,61765caa012cfd8fa6cbdab4f3c55d61dff4efc7dd9647e2d11ee3253b1e01f4,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,6270f38bdf27aebb108331a484220a8bc0b9a1e6a2c4bba6dad89a2f3665bca5,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,67d0a03cdc1f45ce5f4a05ce86f0b588820ba57051be55b15a9fe1a0ff6c2b37,phishing/malware campaign using headers fencing
+2026-11-30,hash,7aafb3804a9049cc9dffa594d2dab626494ac16ee9dae01d25d2cb745f4bc9a5,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,7ad243cd358d916e029ba8ff9a616dfdcab29b594a9ebf08a66a1c4bd63fb7e2,screenconnect malware distribution via bat
+2026-11-30,hash,82756330297589fcbfed51cb24fc29ce83598e08f38226ecbde4a82d1dec91fa,screenconnect malware distribution via bat
+2026-11-30,hash,8868af965ffd47901326658500a8d12f8477820f38bc5ddb8277aefdd715cde8,screenconnect malware distribution via bat
+2026-11-30,hash,99318b4d83850f34b35456c75837e3a360d532f679e927d4d5b86bf5d802edaf,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,adbab93583116a19ed71b2dd8669e438,screenconnect malware distribution via bat
+2026-11-30,hash,b2ffc780650719c03bf8dd6cd4ed26f2,screenconnect malware distribution via bat
+2026-11-30,hash,c1167d9e7abcccbba4ff59d2db9ffe2b,screenconnect malware distribution via bat
+2026-11-30,hash,e4dfd6b5221baec8f13bc55a53599e3f4d20970b8bb6e7cba4f9c1c0cf10a586,phishing/malware campaign using drive-by compromise
+2026-11-30,hash,feb19bebb1091fac6540b8a0227c01fd0bc7d6ef800f1a3ed8eecdfa5545633d,screenconnect malware distribution via bat
+2026-11-30,hash,feefd3436da5c606600d4b1f7c443c13,screenconnect malware distribution via bat
+2026-11-30,ip address,178.16.53.137,phishing/malware campaign using drive-by compromise
+2026-11-30,ip address,37.72.140.76,phishing/malware campaign using drive-by compromise
+2026-11-30,ip address,95.129.234.12,phishing/malware campaign using drive-by compromise
+2026-11-30,url,http://158.94.211.92/st1k23g4bkshdfiyusdfs/,phishing/malware campaign using drive-by compromise
+2026-11-30,url,http://158.94.211.92/std/?sid=1786345977679-p8ujdkti,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://browser-verify-codes.com/exec/v/my/1[Timestamp,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://cdn.coredelivr.com/mpackage.js,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://cdn.quickdelivr.com/mpackage.js?ver=d9d2769a9ef869122d9b73f1bb026465,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://checkingrayid.com/exec/v/my/1[Timestamp,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://checkingrayid.com/my?sid=1794219498910-99nyeinf,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://checkingrayid.com/my?sid=1796033021324-qymhmfoq,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://checkvbrowsenterprise.com/exec/v/std/1[Timestamp,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://checkvbrowsenterprise.com/std?sid=1792485284237-d7ukj7nq,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://clouddelivry.com/?callback=handleCmdCheck_1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://clouddelivry.com/std/?sid=1791229355566-xmpe1eh9,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://cloudeliveryenterprise.com/?sid=1788763594645-3r3cxrp3,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://cloudenterprise26.com/std/?sid=1787561145125-hv8kzkng,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://deathorgloryi.com/gate/verify,phishing/malware campaign using headers fencing
+2026-11-30,url,https://deathorgloryi.com/sp/,phishing/malware campaign using headers fencing
+2026-11-30,url,https://deathorgloryi.com/src/socket.js,phishing/malware campaign using headers fencing
+2026-11-30,url,https://digitalenterprise2026.com/?callback=handleCmdCheck_1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://dntds.shop/jsrepo?rnd=0.7589381677397447&ts=1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://dntds.shop/teamrepo?rnd=bvniar4l&ts=1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://gf5mx4bg.r.us-west-2.awstrack.me/L0/https:%2F%2Ftax.zenledgerr.io%2F/1/010101a22e08b9ae-77fbdfab-ab31-47db-a90f-635b1ddcad59-000000/HNypGT3EF6c2YLW5EEpanrcbXEc=474,screenconnect malware distribution via bat
+2026-11-30,url,https://gf5mx4bg.r.us-west-2.awstrack.me/L0/https:%2F%2Ftax.zenledgerr.io%2F/1/010101a22e1eb22d-28b144e8-df31-49ae-b615-031c459ada20-000000/kEKVEnqHlIBi0GphVOHwO7Xa3dA=474,screenconnect malware distribution via bat
+2026-11-30,url,https://gf5mx4bg.r.us-west-2.awstrack.me/L0/https:%2F%2Ftax.zenledgerr.io%2F/1/010101a22e7c22f2-9b98e9ef-6eec-4e55-bc37-b3e4de2b8436-000000/-d69Sg5ZxeooehJhvEKYGnYvG_Y=474,screenconnect malware distribution via bat
+2026-11-30,url,https://gf5mx4bg.r.us-west-2.awstrack.me/L0/https:%2F%2Ftax.zenledgerr.io%2F/1/010101a22e9b9d65-5b2e2c3e-f130-4bb4-aef4-451140e0901a-000000/kbdQe6rRgXQhKlcILVTuZtXd84o=474,screenconnect malware distribution via bat
+2026-11-30,url,https://mhb22la2zkfwi3psfc34vp7ydy0xjqhv.lambda-url.ap-northeast-1.on.aws/Myna,phishing/malware campaign using headers fencing
+2026-11-30,url,https://mytds1029380.com/jsrepo?rnd=klzle1f3&ts=1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://securetds.beer/std,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://senterprise2026.com/?callback=handleCmdCheck_1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://simpletdsystem.com/jsrepo?rnd=64l4bm6c&ts=1[Timestamp1,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://sites.google.com/view/matchwithneighbors-sex130/home,"phishing/malware campaign, technique unspecified"
+2026-11-30,url,https://sites.google.com/view/matchwithneighbors-sex131/home,"phishing/malware campaign, technique unspecified"
+2026-11-30,url,https://sites.google.com/view/recent-single-ned-seexx-mate-u/home,"phishing/malware campaign, technique unspecified"
+2026-11-30,url,https://storage.googleapis.com/bnty/bssa/ScreenConnect.ClientSetup.exe,screenconnect malware distribution via executable
+2026-11-30,url,"https://storage.googleapis.com/bnty/bssa/index.html?shem=aimgspe,i3ppal,",screenconnect malware distribution via executable
+2026-11-30,url,https://td910240s.com/std,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://tdssecure.beer/my,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://tdssecure.beer/std,phishing/malware campaign using drive-by compromise
+2026-11-30,url,https://www.google.com/share.google?q=BVs824LiLsf0q4Cba,screenconnect malware distribution via executable
+2026-11-30,url,https://zhzymr.com/code/stwk/activate,phishing/malware campaign using headers fencing
+2026-11-30,url,https://zhzymr.com/link/myzg/go,phishing/malware campaign using headers fencing
+2026-11-30,url,https://zhzymr.com/track/click/glkf,phishing/malware campaign using headers fencing
+2026-12-01,domain,doc1099sc.tax,phishing/malware campaign using interaction required redirector
+2026-12-01,email address,izqmm@izqmm.hfptyq.com,phishing/malware campaign using geofencing
+2026-12-01,email address,kjtvb@kjtvb.hfptyq.com,phishing/malware campaign using geofencing
+2026-12-01,email address,noreply@cars.contact.wechselplaner.de,"phishing/malware campaign, technique unspecified"
+2026-12-01,email address,noreply@ces.contact.wechselplaner.de,"phishing/malware campaign, technique unspecified"
+2026-12-01,email address,noreply@email-provider.ai,phishing/malware campaign using interaction required redirector
+2026-12-01,email address,notification-client.securite1@bnpparibas.fr,"phishing/malware campaign, technique unspecified"
+2026-12-01,email address,notification-client.securite1@cic.fr,phishing/malware campaign using geofencing
+2026-12-01,email address,notification-client.securite2@cic.fr,phishing/malware campaign using geofencing
+2026-12-01,email address,notification-client.securite3@cic.fr,phishing/malware campaign using geofencing
+2026-12-01,email address,notification-client.securite@bnppaaris.fr,"phishing/malware campaign, technique unspecified"
+2026-12-01,email address,notification-client.securite@bnpparibas.fr,"phishing/malware campaign, technique unspecified"
+2026-12-01,email address,notification-client.securite@cic.fr,phishing/malware campaign using geofencing
+2026-12-01,email address,notification-clients.securite@bnppaaris.fr,"phishing/malware campaign, technique unspecified"
+2026-12-01,email address,notification-clients.securite@cic.fr,phishing/malware campaign using geofencing
+2026-12-01,email address,xwgpc@xwgpc.hfptyq.com,phishing/malware campaign using geofencing
+2026-12-01,email address,yscoh@yscoh.hfptyq.com,phishing/malware campaign using geofencing
+2026-12-01,email address,zrsml@zrsml.hfptyq.com,phishing/malware campaign using geofencing
+2026-12-01,hash,44e655840de61f70c038271856b451651a51c6b6a12e56a65708ea22c77dcdaf,phishing/malware campaign using interaction required redirector
+2026-12-01,hash,9bc867d9fb3cbb48d9ee2df938d07b8fa2d36850f3cad49decb2c966682ebf70,phishing/malware campaign using geofencing
+2026-12-01,url,https://api.telegram.org/bot9148903165:AAGJLqzMFw579atJ11wW3EoCuuXQ2VTHPtk/sendMessage,phishing/malware campaign using interaction required redirector
+2026-12-01,url,https://banqueentreprise-bnpparibas.phototan-commerz.com/,"phishing/malware campaign, technique unspecified"
+2026-12-01,url,https://bnpparibas-entreprise.phototan-commerz.com/index.html,"phishing/malware campaign, technique unspecified"
+2026-12-01,url,https://bullinsurancea.com/p2.html,phishing/malware campaign using geofencing
+2026-12-01,url,https://cicsecure.phototan-commerz.com/NoPuUZUkxi-5giyDJs/auth/post.php,phishing/malware campaign using geofencing
+2026-12-01,url,https://cicsecure.phototan-commerz.com/NoPuUZUkxi-5giyDJs/index.html,phishing/malware campaign using geofencing
+2026-12-01,url,https://cicsecure.phototan-commerz.com/NoPuUZUkxi-5giyDJs/panel/fetch.php,phishing/malware campaign using geofencing
+2026-12-01,url,https://cicsecure.phototan-commerz.com/NoPuUZUkxi-5giyDJs/panel/update_statu.php,phishing/malware campaign using geofencing
+2026-12-01,url,https://cicsecure.phototan-commerz.com/index.html,phishing/malware campaign using geofencing
+2026-12-01,url,https://dfsw03.com/1EbNw0O2LR.museum,phishing/malware campaign using geofencing
+2026-12-01,url,https://dfsw03.com/54d6FBFiD0.group,phishing/malware campaign using geofencing
+2026-12-01,url,https://dfsw03.com/tL28CYdb6E.okayama-city.jp,phishing/malware campaign using geofencing
+2026-12-01,url,https://dfsw03.com/vUlbxVINlH.ehime.jp,phishing/malware campaign using geofencing
+2026-12-01,url,https://doc1099sc.tax/PH98PB/?_r=ab69d799,phishing/malware campaign using interaction required redirector
+2026-12-01,url,https://firebasestorage.googleapis.com/v0/b/cb-txid.firebasestorage.app/o/en_acrobat.msi?alt=media&token=82e15d4e-2f68-4629-b5cc-52a8153ffcf2,phishing/malware campaign using interaction required redirector
+2026-12-01,url,https://search.app/Y4DHj,phishing/malware campaign using interaction required redirector
+2026-12-01,url,https://xaeh524vk4253rx27tg4pbok2i0gjbrm.lambda-url.ap-northeast-1.on.aws/mhlw,phishing/malware campaign using geofencing
+2026-12-02,domain,organizationname.tld,phishing/malware campaign using interaction required redirector
+2026-12-02,domain,p-5i5osr9a.workers.dev,phishing/malware campaign using interaction required redirector
+2026-12-02,domain,user.name,phishing/malware campaign using interaction required redirector
+2026-12-02,email address,dse_na2@docusign.net,phishing/malware campaign using interaction required redirector
+2026-12-02,email address,noreply@44g4zb.verimucecer.click,phishing/malware campaign using geofencing
+2026-12-02,email address,noreply@ckucsn.verimucecer.click,phishing/malware campaign using geofencing
+2026-12-02,email address,noreply@cw3y1k.verimucecer.click,phishing/malware campaign using geofencing
+2026-12-02,email address,noreply@njy5tl.verimucecer.click,phishing/malware campaign using geofencing
+2026-12-02,email address,noreply@y2t9vl.verimucecer.click,phishing/malware campaign using geofencing
+2026-12-02,email address,noreply@zymzi4.verimucecer.click,phishing/malware campaign using geofencing
+2026-12-02,email address,quarantine@ess.barracudanetworks.com,phishing/malware campaign using device code phishing
+2026-12-02,ip address,95.133.231.26,phishing/malware campaign using interaction required redirector
+2026-12-02,url,https://dock-6edbea6b.pacifictrustuk.com/4L85QExSDh/GjqdrywV636nI488WvWBZX5kG2Mtc7,phishing/malware campaign using device code phishing
+2026-12-02,url,https://dock-6edbea6b.pacifictrustuk.com/api/s/39wtrctcgzj,phishing/malware campaign using device code phishing
+2026-12-02,url,https://dock-6edbea6b.pacifictrustuk.com/api/visit/beacon,phishing/malware campaign using device code phishing
+2026-12-02,url,https://lab-b46dfe22.pacifictrustuk.com/ACPaLty2b4/aHomV30kOdvFRPG5G2zDxRtsZ3CyVE,phishing/malware campaign using device code phishing
+2026-12-02,url,https://luoyvbj.p-5i5osr9a.workers.dev/,phishing/malware campaign using interaction required redirector
+2026-12-02,url,"https://microsoft.com/devicelogin,",phishing/malware campaign using interaction required redirector
+2026-12-02,url,"https://microsoft.com/devicelogin,",phishing/malware campaign using device code phishing
+2026-12-02,url,https://pro.manoucir.online/5Rfvq6-hsFnE-E7IloRk/espace/post.php,phishing/malware campaign using geofencing
+2026-12-02,url,https://pro.manoucir.online/5Rfvq6-hsFnE-E7IloRk/office/fetch.php,phishing/malware campaign using geofencing
+2026-12-02,url,https://pro.manoucir.online/5Rfvq6-hsFnE-E7IloRk/office/update_statu.php,phishing/malware campaign using geofencing
+2026-12-02,url,https://pro.manoucir.online/5Rfvq6-hsFnE-HpDOe8t/index.html,phishing/malware campaign using geofencing
+2026-12-02,url,https://s3.us-east-2.amazonaws.com/wsikjkdhd/index.html,phishing/malware campaign using interaction required redirector
+2026-12-02,url,https://sites.google.com/geflory.com/signin98765/home,phishing/malware campaign using device code phishing
+2026-12-02,url,https://sites.google.com/zbuilds.net/document/home,phishing/malware campaign using interaction required redirector
+2026-12-02,url,https://sogecashnet-progeliance.app/V98/,phishing/malware campaign using geofencing
+2026-12-02,url,https://waz.minusamxa.com,phishing/malware campaign using geofencing
+2026-12-02,url,https://xyz.purplelilacgrey.click/api/init_device_flow,phishing/malware campaign using interaction required redirector
+2026-12-02,url,https://xyz.purplelilacgrey.click/api/lure/track,phishing/malware campaign using interaction required redirector
+2026-12-02,url,https://xyz.purplelilacgrey.click/api/poll_token?flow_id=OIQtoCYrqwmQegJWOufaGjAsBz53UTbEfJhOq0SghCQ&template_key=onedrive,phishing/malware campaign using interaction required redirector
+2026-12-03,domain,vidalcc.centrastage.net,datto malware distribution via headers fencing
+2026-12-03,email address,dse@docusign.net,datto malware distribution via headers fencing
+2026-12-03,hash,16908847e0db4e0b7c378b0d38225cfea616d8b1,datto malware distribution via headers fencing
+2026-12-03,hash,61e29bb58604aeadd43b89f4d8e97eed,datto malware distribution via headers fencing
+2026-12-03,hash,932dbaaf60f2fa392893c3877139e2d896817553ab00e8fa10bc6442b5dea34c,datto malware distribution via headers fencing
+2026-12-03,url,https://web-secaccess.com/dcs,datto malware distribution via headers fencing
+2026-12-03,url,https://web-secaccess.com/dcs/Windows/download/index.php,datto malware distribution via headers fencing
+2026-12-03,url,https://web-secaccess.com/dcs/Windows/utility.php,datto malware distribution via headers fencing
