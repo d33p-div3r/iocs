@@ -1,0 +1,365 @@
+date,ioc_type,ioc,description
+2026-12-05,email address,noreply@myteambms.com,credential phishing spoofing benefits vendor
+2026-12-05,domain,clickget.pro,phishing redirect domain
+2026-12-05,url,https://www.google.com/goto?url=CAESXgHrOzAVT_4xvFce1zK0LCf-7Dj81vDNDjYrSWahvaNG0GBCdDYatXxBdJPJGJ55oAq_92iA2Xy2PUaqd9qgcRFqVowEwWUko__hJh_K8NZ4_Ti30B7RUqezvLlNhxM,phishing redirect via google goto endpoint
+2026-12-05,domain,csbsgov.org,phishing/malware campaign using social engineering
+2026-12-05,email address,adbla@adbla.zhuxian1.com,phishing/malware campaign using geofencing
+2026-12-05,email address,bsbwt@bsbwt.yongan8.com,phishing/malware campaign using geofencing
+2026-12-05,email address,comprobantes@efacturacion.com,grandoreiro malware distribution via wmi
+2026-12-05,email address,steven.hamrick@csbsgov.org,phishing/malware campaign using social engineering
+2026-12-05,email address,toll@toll.tianzhoncheng.com,phishing/malware campaign using headers fencing
+2026-12-05,hash,e12c6de85f23020e2332c11a7b0d8fcb58680a3c99392815efcad5da73846d94,phishing/malware campaign using geofencing
+2026-12-05,hash,e78136f2078dc63166337a3b5bbe7b25004c9caf50b221f0ce29e2aabed9dd63,phishing/malware campaign using headers fencing
+2026-12-05,ip address,43.167.17.250,phishing/malware campaign using geofencing
+2026-12-05,ip address,43.167.33.166,phishing/malware campaign using headers fencing
+2026-12-05,ip address,43.167.38.190,phishing/malware campaign using headers fencing
+2026-12-05,ip address,43.167.88.107,phishing/malware campaign using geofencing
+2026-12-05,url,http://16.145.229.236,grandoreiro malware distribution via wmi
+2026-12-05,url,https://0574zw.com/1xyybTFpWb.gifu.jp,phishing/malware campaign using geofencing
+2026-12-05,url,https://229.89.74.97.host.secureserver.net/,grandoreiro malware distribution via wmi
+2026-12-05,url,https://78ss2v5l0huk.s3.ap-northeast-1.amazonaws.com/kenpo.apk,phishing/malware campaign using geofencing
+2026-12-05,url,https://7sb5ygowkggxwi4foynm2jrn5u0ucdxu.lambda-url.ap-northeast-1.on.aws/MYNA,phishing/malware campaign using headers fencing
+2026-12-05,url,https://9ttw0n7ixyhw1t.s3.ap-northeast-1.amazonaws.com/MYNA.apk,phishing/malware campaign using headers fencing
+2026-12-05,url,https://bofengjaj.com/data/hiubz.json,phishing/malware campaign using headers fencing
+2026-12-05,url,https://dns.google:443/resolve?name=cow.hosthampster.com,grandoreiro malware distribution via wmi
+2026-12-05,url,https://engagerockets.com/main.html?xc=3d7bd5fdc26df8b2.15089de845ae91aad85fcc825915363ea51a479f12febbcfc9bec2a97ded8bfe.1796805862,phishing/malware campaign using geofencing
+2026-12-05,url,https://hfbcjc.com/,phishing/malware campaign using headers fencing
+2026-12-05,url,https://hfbcjc.com/gate/verify,phishing/malware campaign using headers fencing
+2026-12-05,url,https://hfbcjc.com/loading.gif,phishing/malware campaign using headers fencing
+2026-12-05,url,https://hfbcjc.com/sp/,phishing/malware campaign using headers fencing
+2026-12-05,url,https://hfbcjc.com/sp/download.html,phishing/malware campaign using headers fencing
+2026-12-05,url,https://hfbcjc.com/src/socket.js,phishing/malware campaign using headers fencing
+2026-12-05,url,https://rq2y6pilrjlid2w2udi46vqdiu0ppyhs.lambda-url.ap-northeast-1.on.aws/kenpo,phishing/malware campaign using geofencing
+2026-12-05,url,https://tianzhoncheng.com/l/pznr,phishing/malware campaign using headers fencing
+2026-12-05,url,https://tianzhoncheng.com/pages/vnmn.html,phishing/malware campaign using headers fencing
+2026-12-07,domain,01x2kflh.cmdline,xworm malware distribution via wmi
+2026-12-07,domain,02dtxokc.cmdline,xworm malware distribution via wmi
+2026-12-07,domain,044wr5t1.cmdline,xworm malware distribution via powershell
+2026-12-07,domain,bf0zxi5p.cmdline,xworm malware distribution via powershell
+2026-12-07,domain,bin.carved,xworm malware distribution via wmi
+2026-12-07,domain,cristiano.castro,venomrat malware distribution via scheduled task
+2026-12-07,domain,csc1d1154322fed47dca0a88579122a8f.tmp,xworm malware distribution via wmi
+2026-12-07,domain,csc523da9ea4ccb4aa5b63a8749f69916.tmp,xworm malware distribution via powershell
+2026-12-07,domain,csc5d2190c972fe48b797f298b69dc444c0.tmp,xworm malware distribution via powershell
+2026-12-07,domain,csc84a167d611a24c3bab13df7eaebfcb2.tmp,xworm malware distribution via powershell
+2026-12-07,domain,csc8e8353bde134b3cae8ccdf53dc31a5.tmp,xworm malware distribution via wmi
+2026-12-07,domain,csc9684565182a4756ade4c2cdfedf9b70.tmp,xworm malware distribution via wmi
+2026-12-07,domain,cscb598595fda0c4f5ab331bfd5fc83cbb0.tmp,xworm malware distribution via wmi
+2026-12-07,domain,cscc18fdaf4e7849dfa4e2dee4e3d9dec4.tmp,xworm malware distribution via powershell
+2026-12-07,domain,csccb168ff039594367b4c7e3afb4dd355a.tmp,xworm malware distribution via wmi
+2026-12-07,domain,docusignfiles.online,fleetdeck malware distribution via pdf
+2026-12-07,domain,estoque.compras,venomrat malware distribution via scheduled task
+2026-12-07,domain,hyhfddbd.cmdline,xworm malware distribution via wmi
+2026-12-07,domain,j0ityidd.cmdline,xworm malware distribution via powershell
+2026-12-07,domain,maicon.franca,venomrat malware distribution via scheduled task
+2026-12-07,domain,mmpetisw.cmdline,xworm malware distribution via powershell
+2026-12-07,domain,net.webclient,xworm malware distribution via powershell
+2026-12-07,domain,net.webclient,venomrat malware distribution via scheduled task
+2026-12-07,domain,plbp1ilv.cmdline,xworm malware distribution via wmi
+2026-12-07,domain,res17e2.tmp,xworm malware distribution via wmi
+2026-12-07,domain,res23a3.tmp,xworm malware distribution via powershell
+2026-12-07,domain,res5e0d.tmp,xworm malware distribution via powershell
+2026-12-07,domain,res75ab.tmp,xworm malware distribution via powershell
+2026-12-07,domain,res8698.tmp,xworm malware distribution via wmi
+2026-12-07,domain,resa1d7.tmp,xworm malware distribution via wmi
+2026-12-07,domain,rescf2a.tmp,xworm malware distribution via wmi
+2026-12-07,domain,resdc1b.tmp,xworm malware distribution via wmi
+2026-12-07,domain,rese6e9.tmp,xworm malware distribution via powershell
+2026-12-07,domain,s.status,fleetdeck malware distribution via pdf
+2026-12-07,domain,s.stop,fleetdeck malware distribution via pdf
+2026-12-07,domain,s.waitforstatus,fleetdeck malware distribution via pdf
+2026-12-07,domain,system.intptr,xworm malware distribution via powershell
+2026-12-07,domain,system.runtime.interopservices.charset.unicode,xworm malware distribution via powershell
+2026-12-07,domain,system.runtime.interopservices.dllimport,xworm malware distribution via powershell
+2026-12-07,domain,text.encoding,fleetdeck malware distribution via pdf
+2026-12-07,domain,wony0ww2.cmdline,xworm malware distribution via wmi
+2026-12-07,domain,www.aktivaciya-podpiski.ru,guloader malware distribution via powershell
+2026-12-07,domain,www.dvor32.ru,guloader malware distribution via powershell
+2026-12-07,domain,www.grupoacquabella.com.br,guloader malware distribution via powershell
+2026-12-07,domain,www.ingridlovise.no,guloader malware distribution via powershell
+2026-12-07,domain,www.mb-lifestyle.ru,guloader malware distribution via powershell
+2026-12-07,domain,www.sheleader.pl,guloader malware distribution via powershell
+2026-12-07,domain,www.winegret.ru,guloader malware distribution via powershell
+2026-12-07,domain,www.wxuf4q34.lol,guloader malware distribution via powershell
+2026-12-07,email address,acailandiacentro@wizard.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,account@accemould.com,xworm malware distribution via wmi
+2026-12-07,email address,adam.bkheet@mokasco.com,darkcloud malware distribution via compressed executable
+2026-12-07,email address,adriananovelli@santos.sp.gov.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,amanda@learyassociates.net,venomrat malware distribution via scheduled task
+2026-12-07,email address,atendimento@corinthiansipiranga.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,augustusplazahotel@terra.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,cristiano.castro@ptractor.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,e.bautista@mokasco.com,darkcloud malware distribution via compressed executable
+2026-12-07,email address,educacao@itaverava.mg.gov.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,estoque.compras@northimplant.med.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,geral@portoriver.pt,venomrat malware distribution via scheduled task
+2026-12-07,email address,gilsenmaramiguel@santos.sp.gov.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,goods@goods.zhirenwj.com,phishing/malware campaign using geofencing
+2026-12-07,email address,ivsshipping@tkslogistics.com,darkcloud malware distribution via compressed executable
+2026-12-07,email address,kiss@kiss.jzgjb.com,phishing/malware campaign using geofencing
+2026-12-07,email address,list@list.zhirenwj.com,phishing/malware campaign using geofencing
+2026-12-07,email address,maicon.franca@ptractor.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,mailuser@zxhardware.com,xworm malware distribution via powershell
+2026-12-07,email address,mariasouza@santos.sp.gov.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,michael.tjong1@bhp.com,venomrat malware distribution via scheduled task
+2026-12-07,email address,noreply@mail.docusignadmin.help,fleetdeck malware distribution via pdf
+2026-12-07,email address,pecas02@dmauto.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,reservas@hotelcentral-ro.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,reservas@hsolaris.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,rory@foreplate.com,guloader malware distribution via powershell
+2026-12-07,email address,rose@rose.jzgjb.com,phishing/malware campaign using geofencing
+2026-12-07,email address,sales@camcew.com,xworm malware distribution via wmi
+2026-12-07,email address,sales@vuacas.com,xworm malware distribution via wmi
+2026-12-07,email address,valentinafigueiredo@wizard.com.br,venomrat malware distribution via scheduled task
+2026-12-07,email address,ventas@belraysatours.com,venomrat malware distribution via scheduled task
+2026-12-07,email address,zope@zope.jzgjb.com,phishing/malware campaign using geofencing
+2026-12-07,hash,045555ae35a983a7e6c37ee7f27748c20a339ff07bfaab193cab0ab7a78c1272,xworm malware distribution via powershell
+2026-12-07,hash,08fc6a74da6c2a3664e910033c74ff1b,fleetdeck malware distribution via pdf
+2026-12-07,hash,0d3b4f9154a8f9d3bff98e1b2447260744bde32f,fleetdeck malware distribution via pdf
+2026-12-07,hash,136a943b16033a93caa63bc01c0e8b12,xworm malware distribution via wmi
+2026-12-07,hash,1661b52144c9c0150a9b939ffe9d4af1c02d0acf35fab9bd61addc29997411ae,xworm malware distribution via wmi
+2026-12-07,hash,1eb1221ee7f994a8ae6763e21a677a4f66dc0ba34184089b9ed0b54d8411fc8f,guloader malware distribution via powershell
+2026-12-07,hash,379b75ab976d803022f94419c3381214,fleetdeck malware distribution via pdf
+2026-12-07,hash,435d85fe9d8c6587231d35caa0cb5e03,xworm malware distribution via wmi
+2026-12-07,hash,479f34fbba3ff090605fe04b982573ae64918500c6c8e7e7d50c3d49923a2496,fleetdeck malware distribution via pdf
+2026-12-07,hash,4cc6f9d005954e53e89183f81f482718f843296408e38a36722c2e08e4b82081,xworm malware distribution via wmi
+2026-12-07,hash,4d32c41ffedcc60d3094f85ae4b1b86ed354ff3756997a240552982fe8ced712,xworm malware distribution via powershell
+2026-12-07,hash,4f1df812e3601b99a9a16eb61f36cf22,guloader malware distribution via powershell
+2026-12-07,hash,59321d1a5fd4679b5de760b34c92b6c45fc694828a86508947dd0c0ac8b565df,venomrat malware distribution via scheduled task
+2026-12-07,hash,670d6a5ab8482ceb20a17d2a15506b16e380520879e73d20e1a4e2cf555b2372,fleetdeck malware distribution via pdf
+2026-12-07,hash,844f8774aefaf98d5d3df4f6551c3289,xworm malware distribution via wmi
+2026-12-07,hash,8cf7c9f05d7eebc2a6ce840ac7036590,darkcloud malware distribution via compressed executable
+2026-12-07,hash,9e9deeba6456dd30c79f1ddd76327afc120ca0591389eba05fd26d25d233fcff,xworm malware distribution via wmi
+2026-12-07,hash,9efdef1ddcba0e41f2d3460397a659c3,darkcloud malware distribution via compressed executable
+2026-12-07,hash,a4e679472826e252c4d6dc8869b43f468474b724a8d5a8b9d12831eae8cfdbc5,darkcloud malware distribution via compressed executable
+2026-12-07,hash,bdc3b1f874052adaf7f4b05187d17f07,fleetdeck malware distribution via pdf
+2026-12-07,hash,bf5d31edde0a1039a324906811842b9ac0d314b726087e82c0c181ef4b682473,xworm malware distribution via wmi
+2026-12-07,hash,c1b357648fbd705bf04e6d1636233374,fleetdeck malware distribution via pdf
+2026-12-07,hash,d0725d7217c601493292e42bb32f0cb3,venomrat malware distribution via scheduled task
+2026-12-07,hash,dda81c89434c0b32e724c53392ac2f09421f909ccf21a0dba4f819e8d75e434b,phishing/malware campaign using geofencing
+2026-12-07,hash,e2d150c38a182a8e1d24134f2c392ed8032502bf7a609d7723f35335834811dd,darkcloud malware distribution via compressed executable
+2026-12-07,hash,e84d5eca26c9295452f7c23899229f5c,xworm malware distribution via powershell
+2026-12-07,ip address,153.52.184.197,xworm malware distribution via powershell
+2026-12-07,ip address,18.221.57.183,venomrat malware distribution via scheduled task
+2026-12-07,ip address,2.8.0.1,venomrat malware distribution via scheduled task
+2026-12-07,ip address,203.202.232.29,xworm malware distribution via wmi
+2026-12-07,url,http://192.3.42.81/19/givenmebest.hta,xworm malware distribution via powershell
+2026-12-07,url,"http://192.3.42.81/19/givenmebest.hta&#x27;,&#x27;C:\Users\User\AppData",xworm malware distribution via powershell
+2026-12-07,url,http://192.3.42.81/www.villanovas.eduuniversitybusinessacademicsundergraduate-programsdegreesinternational-businesis.html,xworm malware distribution via powershell
+2026-12-07,url,http://www.accessfinal.com/3xwz/,guloader malware distribution via powershell
+2026-12-07,url,http://www.accessfinal.com/3xwz/?7nEkWy=8A2BiUayPk/0eSt0rl+jAlpnqnTlCN4iB3oI3r+/FzD6iLqQi2cZx6EC5vvLNlk62/feJSwa1c862Nfdf9fMFNjEk1Dvq0ImPyhZz2DXD5T0VCXTJBKcOKXgiJpoMQiT7Sn7zo/XuCF8/gBkHyEigbKL0ZtybC1bAtnpmo5XubKW&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.accessfinal.com/3xwz/?HUkULZv=8A2BiUayPk/0eSt0rl+jAlpnqnTlCN4iB3oI3r+/FzD6iLqQi2cZx6EC5vvLNlk62/feJSwa1c862Nfdf9fMFNjEk1Dvq0ImPyhZz23UJ5z5Uw3tABa6NKb2xt1sNQ2x5CmP2bXUniFd9ABgEWZExd+z7bVKZwMEE972svc=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.banditjitu-id.com/bdc9/,guloader malware distribution via powershell
+2026-12-07,url,http://www.banditjitu-id.com/bdc9/?Rz=6Dt5MYQQ0oM&7nEkWy=a1kF2K5UlBnp6r+YOHYbaf9YDMMEkw2MALKyk7dp6dLma9S5baLG+gugyCzdEYCS/1I6UgWR4bBhWfo+0QSM96VQxZ1D+eEhpcbO0XqFf+QH2pOzzuoqqCUVxOHDPOlIfMXUBTzyAgOqK2YeCByB5mUn3MOSo+EKXM0CJKwlHE6h,guloader malware distribution via powershell
+2026-12-07,url,http://www.banditjitu-id.com/bdc9/?jFP=EwXwF_-QQWWG&HUkULZv=a1kF2K5UlBnp6r+YOHYbaf9YDMMEkw2MALKyk7dp6dLma9S5baLG+gugyCzdEYCS/1I6UgWR4bBhWfo+0QSM96VQxZ1D+eEhpcbO0XeGV+wK3buN6u4MpCYDiqbHOOxqdcWgEgbxJAOLIWYaBlvnoggf4O2qqM9VTcodDNU=,guloader malware distribution via powershell
+2026-12-07,url,http://www.carinepavard.com/74e7/,guloader malware distribution via powershell
+2026-12-07,url,http://www.carinepavard.com/74e7/?7nEkWy=ZmrICkrNL8cyMRQnQzdD0FA8CBw8Pm2ereHP+qaUEUWgsEfkEuIk8w8fSMc9rW2Pr5oZCo/hramoX9QWLTp7xMJLF3XFuxN2iu6d80CiA28NS1Pqi2T7KBqt8QvG8lig9HvriGj1FozoCKlYAhOc4zf+Hb83djhUAYlkSg7EsNwW&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.carinepavard.com/74e7/?HUkULZv=ZmrICkrNL8cyMRQnQzdD0FA8CBw8Pm2ereHP+qaUEUWgsEfkEuIk8w8fSMc9rW2Pr5oZCo/hramoX9QWLTp7xMJLF3XFuxN2iu6d802hK2cATHvUr2DdJBm7v0zC9l2C/Xufn1L2MIzJAqlcDFT6p1rGIZEPfRYLEI57Ync=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.dvor32.ru/k65f/,guloader malware distribution via powershell
+2026-12-07,url,http://www.dvor32.ru/k65f/?Rz=6Dt5MYQQ0oM&7nEkWy=aHUvT0uRnFOZasNYVv16kenVXndPuOeTr1FKnsQankE5ETdkA9glTwZrrBK8CIz+vzR1vl/VTYbcdLxqW8fM3Tmuhdk88lLR1ynTSlF5tX7uxD5ANC1H2FfEtHM6i3fMEWCgoXAjrkDtFVhStinljsH48wo3l1eGD8kZJGEa/fbC,guloader malware distribution via powershell
+2026-12-07,url,http://www.dvor32.ru/k65f/?jFP=EwXwF_-QQWWG&HUkULZv=aHUvT0uRnFOZasNYVv16kenVXndPuOeTr1FKnsQankE5ETdkA9glTwZrrBK8CIz+vzR1vl/VTYbcdLxqW8fM3Tmuhdk88lLR1ynTSlx6nXbjwxZ+EClh1FTS+jQ+j3LuGGDUtkogiEDMH1hWuG6DyqzAzyQPnHnZHs4GDBg=,guloader malware distribution via powershell
+2026-12-07,url,http://www.grupoacquabella.com.br/8s36/,guloader malware distribution via powershell
+2026-12-07,url,http://www.grupoacquabella.com.br/8s36/?7nEkWy=oQ80S9syRt6ICO92IJzvQbU0KaTc95vKPtTykMB8BF5hS30v1DSkN2N8yj4DpafXcv0GCu+xAsRA/qB0LbHhsevwFlKAao2RzoyusR0MkoLLH/kv8deChqHl0ue9m/C2Hg55Iaqpx+BXLFPYxOxgzc1SCA8utwoJsMbw37xgIP6S&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.grupoacquabella.com.br/8s36/?HUkULZv=oQ80S9syRt6ICO92IJzvQbU0KaTc95vKPtTykMB8BF5hS30v1DSkN2N8yj4DpafXcv0GCu+xAsRA/qB0LbHhsevwFlKAao2RzoyusRAPuorGGNER1dOkiqLznKC5n/WUFw4NNpCq4eB2JlPcyqsGiaBqNCEWvCRWocHv98U=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.ingridlovise.no/xocp/,guloader malware distribution via powershell
+2026-12-07,url,http://www.ingridlovise.no/xocp/?7nEkWy=Q+lQiwdqcA/o+QGgoIhMLoEG/owCZZBqI9fMOjmkItdvnQTxmK9ULPZqdW1eV0FhJ8ZE1lut6NVVF30K+J3rNsVtSTxQv2tHvwTEq4hqGSx2xlwOb86yl8kHgPYiPHKrfTcDuOLf+AA5hlcqFECbIt0uunJeQkSwRbd3rZ38Twrn&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.ingridlovise.no/xocp/?HUkULZv=Q+lQiwdqcA/o+QGgoIhMLoEG/owCZZBqI9fMOjmkItdvnQTxmK9ULPZqdW1eV0FhJ8ZE1lut6NVVF30K+J3rNsVtSTxQv2tHvwTEq4VpMSR7wXQwS8qUm8oRzrEmOHeJdDd3r9jc3gAYjFcuGgf9ZrAWhlxmSWrvVLBoheQ=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.ordariko.com/fec0/,guloader malware distribution via powershell
+2026-12-07,url,http://www.ordariko.com/fec0/?7nEkWy=cVsXwuho5liKzF0H9FrlCgAg4NLjhNeQ4dow/GtvE4W67iNXnqKC2pg4CaBQhvIADYbW1dSpeWWUlmv0Zkd/Pdd11yl+Y5kvrzvL39Ztas0WDyE6xwzwLhE3FmBu0479Ng8tZUUDGur8uN9f8YHmUUPZdd75iAaZcE6/7BM3TB4n&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.ordariko.com/fec0/?HUkULZv=cVsXwuho5liKzF0H9FrlCgAg4NLjhNeQ4dow/GtvE4W67iNXnqKC2pg4CaBQhvIADYbW1dSpeWWUlmv0Zkd/Pdd11yl+Y5kvrzvL39tuQsUbCAkE4wjWIhIhWCdq14vfPw9Zcn8APOrdst9b/8aAFS7hSfDBgyjGYUmgxGo=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.restaurant-kermoor.com/wrqe/,guloader malware distribution via powershell
+2026-12-07,url,http://www.restaurant-kermoor.com/wrqe/?7nEkWy=cAgc0v+/ZgNGnkCSx4v6ogbwStATATcBUfhNGWt5OmElfJD0Jnw2+WnwsLikd8cgNokflOUSIhFFCKi4xZ9xkFvvkMjZCHz3bAsXUEdRfqZy3UgXh9mjqbENCGlUUXViW/58Gg4xrf2o8BmaoquByfGtONv95PbvA1Q5ZvemDqL4&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.restaurant-kermoor.com/wrqe/?HUkULZv=cAgc0v+/ZgNGnkCSx4v6ogbwStATATcBUfhNGWt5OmElfJD0Jnw2+WnwsLikd8cgNokflOUSIhFFCKi4xZ9xkFvvkMjZCHz3bAsXUEpSVq5/2mApo92FpbIbRi5QVXBAUv4IDTQyi/2J+hmerOznjZyVBPXF79iwElMmTo4=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.sheleader.pl/s5te/,guloader malware distribution via powershell
+2026-12-07,url,http://www.sheleader.pl/s5te/?7nEkWy=neqzbK2llrBUhX24mNozRjYPuOgPXgCPRMHSAuGXJpybuf/ScjaZMIrKx614/rs/PQOpY0/ECL7m74m0BtBeKh5RvWpbE5IAoqoylEJXRdw6/P3xFLNUxXcROlt9p9b5tQ9UbE7clKk/4fr4gRkSMd4DsxxxPn0HUrPZA2ouYuTU&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.sheleader.pl/s5te/?HUkULZv=neqzbK2llrBUhX24mNozRjYPuOgPXgCPRMHSAuGXJpybuf/ScjaZMIrKx614/rs/PQOpY0/ECL7m74m0BtBeKh5RvWpbE5IAoqoylE9UbdQ3+9XPMLdyyXQHdBx5o9PbvA8ge3Tfsqke6/r8j150dbM7jzJJNVNYQ7TGKxM=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.tramontte.com/du5u/,guloader malware distribution via powershell
+2026-12-07,url,http://www.tramontte.com/du5u/?7nEkWy=yuk0phpbuOVNdj0Qioik245RpSqOMhQna6AbA2P9ZAs++HqomPAOXgkniratMITFvLMm/U5YsbXx+Q+nl2z2LmpxuSVXOk+C+/tlFLH80chiT/Bkn8xuudjdg67dC5iHalBnrvNXImzzxSt7WMe5lxVqCvNNImc/0m+BoK+2cP5L&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.tramontte.com/du5u/?HUkULZv=yuk0phpbuOVNdj0Qioik245RpSqOMhQna6AbA2P9ZAs++HqomPAOXgkniratMITFvLMm/U5YsbXx+Q+nl2z2LmpxuSVXOk+C+/tlFLz/+cBvSNhau8hItdvLzenZD52lY1ATuclUBGzSzyt/VoDf03hSNt11KUlgw2ieiNY=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,http://www.winegret.ru/wjrv/,guloader malware distribution via powershell
+2026-12-07,url,http://www.winegret.ru/wjrv/?7nEkWy=dr1bTIMMVP7/JOl/uP24McVuUU6PwdXPHziGdeCI6a50/qKFUnGOb7Vb1oawy/RV/FFiCk4wuJ+6CUsAnUHloCwXnjLWuQfshfpRvCOiujjutactTFF+IA8HcWKLStMWjylkDghar/EmkCkCgMGGn4teeHr63QcHje1woU6gVXP0&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.winegret.ru/wjrv/?jFP=EwXwF_-QQWWG&HUkULZv=dr1bTIMMVP7/JOl/uP24McVuUU6PwdXPHziGdeCI6a50/qKFUnGOb7Vb1oawy/RV/FFiCk4wuJ+6CUsAnUHloCwXnjLWuQfshfpRvC6hkjDjso8TaFVYLAwRPyWPTtY0hikQGTJZifEHmikGjobg2+ZmRFTC1ilYnOpviTc=,guloader malware distribution via powershell
+2026-12-07,url,http://www.wxuf4q34.lol/4tlz/,guloader malware distribution via powershell
+2026-12-07,url,http://www.wxuf4q34.lol/4tlz/?7nEkWy=Zj8rg99bpanWnbZ3yZ9Wsay4Mp3KTCs83jRpHe3+gU9d8efNcCbw8a+Wrr3Vmf/SA05tAGLoQ1Fpt581XIVyoMX588YfLYIBDt5gvupBnJxCt3bMsQlBl4x2WhCeBszyW2vjdinaKCG3nSoAIWifMcsK8dxvRbB+Q/LJtJgdyS4I&Rz=6Dt5MYQQ0oM,guloader malware distribution via powershell
+2026-12-07,url,http://www.wxuf4q34.lol/4tlz/?HUkULZv=Zj8rg99bpanWnbZ3yZ9Wsay4Mp3KTCs83jRpHe3+gU9d8efNcCbw8a+Wrr3Vmf/SA05tAGLoQ1Fpt581XIVyoMX588YfLYIBDt5gvudCtJRPsF7ylQ1nm49gFFeaAsnQUmuXYRPZDiGWlyoELy/5daYyzfJXTp4hUvXWnOE=&jFP=EwXwF_-QQWWG,guloader malware distribution via powershell
+2026-12-07,url,https://4ijnxlai0z3r.s3.ap-northeast-1.amazonaws.com/MYNA.apk,phishing/malware campaign using geofencing
+2026-12-07,url,https://afesyjd.com/Gonya4dtwR.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://ahflspjx.com/subscribe/confirm/mcaa,phishing/malware campaign using geofencing
+2026-12-07,url,https://bjymf.com/subscribe/confirm/pfin,phishing/malware campaign using geofencing
+2026-12-07,url,https://cc-cq.com/ItuInbCfMW.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://ccdbizhi.com/newsletter/click/kozl,phishing/malware campaign using geofencing
+2026-12-07,url,https://chucaic.com/subscribe/confirm/rkvz,phishing/malware campaign using geofencing
+2026-12-07,url,https://czwdyiyao.com/subscribe/confirm/eqgd,phishing/malware campaign using geofencing
+2026-12-07,url,https://docusignfiles.online/c/fleetdeck.exe,fleetdeck malware distribution via pdf
+2026-12-07,url,https://drive.google.com/uc?export=download&id=1nIc0vYD6czwHyAKWsW12Rmk6jxmJG6Z6,guloader malware distribution via powershell
+2026-12-07,url,https://drive.google.com/uc?export=download&id=1uDphyI3RrScW-Ejs6St93BTtZ3FHF9MF,guloader malware distribution via powershell
+2026-12-07,url,https://enrolmall.com/newsletter/click/itqa,phishing/malware campaign using geofencing
+2026-12-07,url,https://fldswlsjs.com/subscribe/confirm/scpr,phishing/malware campaign using geofencing
+2026-12-07,url,https://gzjgjt-8.com/8XytoFfaWO.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://hbyxsxpx.com/subscribe/confirm/arli,phishing/malware campaign using geofencing
+2026-12-07,url,https://hfwkjy.com/COYOV5zoC8.hachioji.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://hlbbox.com/5lkvOiU1CB.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://hnsdjt.com/subscribe/confirm/vkre,phishing/malware campaign using geofencing
+2026-12-07,url,https://huanqiudaohotel.com/newsletter/click/jsqg,phishing/malware campaign using geofencing
+2026-12-07,url,https://hzdlocks.com/51hshU1KIu.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://iyoufine.com/AAIvWvinI9.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://jinyingbaozhuang.com/4uZKh68fDbn8,phishing/malware campaign using geofencing
+2026-12-07,url,https://jnnyjt.com/subscribe/confirm/ldxt,phishing/malware campaign using geofencing
+2026-12-07,url,https://junyibs.com/subscribe/confirm/zmbz,phishing/malware campaign using geofencing
+2026-12-07,url,https://jxnx120.com/5Nqs3UDbVwGA,phishing/malware campaign using geofencing
+2026-12-07,url,https://jzgjb.com/subscribe/confirm/gvav,phishing/malware campaign using geofencing
+2026-12-07,url,https://kangqingkeji.com/newsletter/click/gncl,phishing/malware campaign using geofencing
+2026-12-07,url,https://kfqtmr.com/subscribe/confirm/njgn,phishing/malware campaign using geofencing
+2026-12-07,url,https://khcgj.com/subscribe/confirm/wklq,phishing/malware campaign using geofencing
+2026-12-07,url,https://lan-cor.com/WPjNljKR,phishing/malware campaign using geofencing
+2026-12-07,url,https://lejiane.com/newsletter/click/mhbn,phishing/malware campaign using geofencing
+2026-12-07,url,https://linkrjb.me/d0xyeG,xworm malware distribution via powershell
+2026-12-07,url,https://lmitchseelllaw.com/gate/verify,phishing/malware campaign using geofencing
+2026-12-07,url,https://lmitchseelllaw.com/sp/,phishing/malware campaign using geofencing
+2026-12-07,url,https://lmitchseelllaw.com/src/socket.js,phishing/malware campaign using geofencing
+2026-12-07,url,https://lyhdyzj.com/subscribe/confirm/fsft,phishing/malware campaign using geofencing
+2026-12-07,url,https://lzrope.com/9tEFzhICzl.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://makeigame.com/newsletter/click/smoc,phishing/malware campaign using geofencing
+2026-12-07,url,https://maxentzz.com/subscribe/confirm/dphk,phishing/malware campaign using geofencing
+2026-12-07,url,https://mihetong.com/subscribe/confirm/zcxc,phishing/malware campaign using geofencing
+2026-12-07,url,https://mychuanqi.com/subscribe/confirm/ktya,phishing/malware campaign using geofencing
+2026-12-07,url,https://quanbiwang.com/7wq46YpeUU.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://raternmt.com/subscribe/confirm/zvjg,phishing/malware campaign using geofencing
+2026-12-07,url,https://seth168.com/l46KB2MnXJ.kitakyushu.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://subifu.com/subscribe/confirm/xjjy,phishing/malware campaign using geofencing
+2026-12-07,url,https://tjzrwd.com/newsletter/click/oglv,phishing/malware campaign using geofencing
+2026-12-07,url,https://tzmicisty.com/subscribe/confirm/fwvf,phishing/malware campaign using geofencing
+2026-12-07,url,https://tzylhb.com/7tphvE2F3l.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://veron-ta.com/,venomrat malware distribution via scheduled task
+2026-12-07,url,https://veron-ta.com/cim.png,venomrat malware distribution via scheduled task
+2026-12-07,url,https://veron-ta.com/cim.png&#x27;,venomrat malware distribution via scheduled task
+2026-12-07,url,https://vps-idc.com/FGmmx7B3RR.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://vsphoenixs4.com/0bQde3Kkdr.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://whhtsjd.com/fH8WqX2Ltx.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://xfjhq.com/oD4BHVfFYv.hta,phishing/malware campaign using geofencing
+2026-12-07,url,https://ynxxsm.com/HkD33FmEBm.okayama-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://youyueyueqi.com/portal/entry/dafu,phishing/malware campaign using geofencing
+2026-12-07,url,https://yuexiangkongjian.com/subscribe/confirm/beav,phishing/malware campaign using geofencing
+2026-12-07,url,https://yuexiangyuexiang.com/subscribe/confirm/lxsh,phishing/malware campaign using geofencing
+2026-12-07,url,https://yuhuidiandu.com/newsletter/click/xsxu,phishing/malware campaign using geofencing
+2026-12-07,url,https://yunqitixing.com/subscribe/confirm/szro,phishing/malware campaign using geofencing
+2026-12-07,url,https://yxtgfgjc.com/6JLmmfwHav.kumamoto-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://zbnaitai.com/subscribe/confirm/jbpa,phishing/malware campaign using geofencing
+2026-12-07,url,https://zh-libai.com/4zEC9XsZ1L.nagasaki.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://zhgtcjzxkj.com/subscribe/confirm/gyvz,phishing/malware campaign using geofencing
+2026-12-07,url,https://zhirenwj.com/subscribe/confirm/fpwh,phishing/malware campaign using geofencing
+2026-12-07,url,https://zhixiangying.com/newsletter/click/muib,phishing/malware campaign using geofencing
+2026-12-07,url,https://zhmcfgs.com/order/syzr,phishing/malware campaign using geofencing
+2026-12-07,url,https://zhongkeguoyun.com/subscribe/confirm/nlmj,phishing/malware campaign using geofencing
+2026-12-07,url,https://zhufanlawyer.com/MSM1SzzAYa.shizuoka-city.jp,phishing/malware campaign using geofencing
+2026-12-07,url,https://zqjkx.com/subscribe/confirm/cope,phishing/malware campaign using geofencing
+2026-12-07,url,https://zqmxjx.com/newsletter/click/unsc,phishing/malware campaign using geofencing
+2026-12-07,url,https://zyghm.com/subscribe/confirm/fgsw,phishing/malware campaign using geofencing
+2026-12-08,domain,cookie.this,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,email address,corwrlj@volkorenkip.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,iefmvqpln@volkorenkip.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,ktudtabuf@volkorenkip.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,laaqcpekdf@yurtpet.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,m.hastings@cccreationsusa.com,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,email address,movyikrdm@volkorenkip.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,nsyw@yurtpet.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,slffwnww@volkorenkip.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,tvejjqhi@yurtpet.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,ufruhxod@yurtpet.com,phishing/malware campaign using compressed executable
+2026-12-08,email address,wofjnarhd@yurtpet.com,phishing/malware campaign using compressed executable
+2026-12-08,hash,0b5aa4ffe67f0c5e47380126e3277a7cc9febe35cb5582c791d2edb0d93e9dc1,phishing/malware campaign using compressed executable
+2026-12-08,hash,10815883811b735ac803e1c634f19f2a,phishing/malware campaign using compressed executable
+2026-12-08,hash,167cc65d33509165a5384bb36752837500ac36bd70c62cfddd72c60292ad6f9e,phishing/malware campaign using compressed executable
+2026-12-08,hash,17bdcdad007eff72ab5063fdceeb47a7,phishing/malware campaign using compressed executable
+2026-12-08,hash,5e68cd5ef62c0a09414f4f906b8d898f81d1f8f0,phishing/malware campaign using compressed executable
+2026-12-08,hash,9019a62b751c9e8d6c488c61351bbfca691e9b6abaad64f2a88af8ffc2ace4a8,phishing/malware campaign using compressed executable
+2026-12-08,hash,abbe4dd82c4cd78ed910860e92090358c2f68570,phishing/malware campaign using compressed executable
+2026-12-08,hash,b7714ebca5acc14f556370a6be856cab2dae4fb1,phishing/malware campaign using compressed executable
+2026-12-08,hash,d3f8851050ce3a39aec6dd0773eb27c4,phishing/malware campaign using compressed executable
+2026-12-08,ip address,144.172.108.109,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://0b05cef3a.onenocology.com/ngcaH[REDACTED,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://5bd35cf8z.aebiuldersinc.com/4Hna[REDACTED,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://5bd35cf8z.aebiuldersinc.com/qCVg[REDACTED,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://5bd35cf8z.aebiuldersinc.com/rBj7CxP3[REDACTED,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://calendly.com/d/dwck-kk8-bxm,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://wrigthbrotherscs.com/WExOGNhYS0/?submission_uuid=00de45ba-121d-4aba-aa36-2f105e567301,phishing/malware campaign using t1557 adversary-in-the-middle
+2026-12-08,url,https://xmkeg.cc,phishing/malware campaign using compressed executable
+2026-12-09,domain,0ou3it21.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,18tdt.top,formbook malware distribution via javascript
+2026-12-09,domain,1rcwiddq.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,4k1v4en0.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,4vdplji4.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,5198k09.top,formbook malware distribution via javascript
+2026-12-09,domain,actionlink.io,formbook malware distribution via javascript
+2026-12-09,domain,agident.net,formbook malware distribution via javascript
+2026-12-09,domain,agilityhealthcare.in,formbook malware distribution via javascript
+2026-12-09,domain,amazingtechnology.shop,formbook malware distribution via javascript
+2026-12-09,domain,art-craft.pro,formbook malware distribution via javascript
+2026-12-09,domain,cardtag.io,formbook malware distribution via javascript
+2026-12-09,domain,clevr.tools,formbook malware distribution via javascript
+2026-12-09,domain,crossroad-programming.co.uk,formbook malware distribution via javascript
+2026-12-09,domain,csc149a30fc2e34474e916456d0f388c220.tmp,formbook malware distribution via javascript
+2026-12-09,domain,csc1cbcaf17c1074b88bd62b4ff9070c382.tmp,formbook malware distribution via javascript
+2026-12-09,domain,csc1cc49807edc45259a48e8fc92ea99f.tmp,formbook malware distribution via javascript
+2026-12-09,domain,csc7e3077ceb4a433ab3e1b983cde84a51.tmp,formbook malware distribution via javascript
+2026-12-09,domain,cscb4f610ee890c4f99b1cee5773ab38262.tmp,formbook malware distribution via javascript
+2026-12-09,domain,cscdaddcb1779f54fa6b0d313c66576516f.tmp,formbook malware distribution via javascript
+2026-12-09,domain,csceeaf299ed3747e0921e2f11d6e3511b.tmp,formbook malware distribution via javascript
+2026-12-09,domain,cscfd71e96dd647475584bacbf1499680ef.tmp,formbook malware distribution via javascript
+2026-12-09,domain,egor-p-999888767.ru,formbook malware distribution via javascript
+2026-12-09,domain,evfylnl0.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,glycopezill.us,formbook malware distribution via javascript
+2026-12-09,domain,ideal-58.ru,formbook malware distribution via javascript
+2026-12-09,domain,iossos.online,formbook malware distribution via javascript
+2026-12-09,domain,jh5aeqo5.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,krstockse.top,formbook malware distribution via javascript
+2026-12-09,domain,lianghua.yun,formbook malware distribution via javascript
+2026-12-09,domain,lxbgjh3116.top,formbook malware distribution via javascript
+2026-12-09,domain,milemarkclaims.site,formbook malware distribution via javascript
+2026-12-09,domain,myfitspace.shop,formbook malware distribution via javascript
+2026-12-09,domain,mymastermagnitogors.ru,formbook malware distribution via javascript
+2026-12-09,domain,nfb0ley.cc,formbook malware distribution via javascript
+2026-12-09,domain,onyourownterms.live,formbook malware distribution via javascript
+2026-12-09,domain,p3j23trh.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,paris707xgcr.lat,formbook malware distribution via javascript
+2026-12-09,domain,profitwa.site,formbook malware distribution via javascript
+2026-12-09,domain,qualeads.pro,formbook malware distribution via javascript
+2026-12-09,domain,rankriver.top,formbook malware distribution via javascript
+2026-12-09,domain,res3a2a.tmp,formbook malware distribution via javascript
+2026-12-09,domain,res413e.tmp,formbook malware distribution via javascript
+2026-12-09,domain,res676e.tmp,formbook malware distribution via javascript
+2026-12-09,domain,res7ef9.tmp,formbook malware distribution via javascript
+2026-12-09,domain,res8447.tmp,formbook malware distribution via javascript
+2026-12-09,domain,res9e52.tmp,formbook malware distribution via javascript
+2026-12-09,domain,resad51.tmp,formbook malware distribution via javascript
+2026-12-09,domain,resf9da.tmp,formbook malware distribution via javascript
+2026-12-09,domain,rg2q2eey.cmdline,formbook malware distribution via javascript
+2026-12-09,domain,rzcompany.online,formbook malware distribution via javascript
+2026-12-09,domain,speedup.lol,formbook malware distribution via javascript
+2026-12-09,domain,super-store-python-envoy.xyz,formbook malware distribution via javascript
+2026-12-09,domain,thefederalfront.online,formbook malware distribution via javascript
+2026-12-09,domain,trendyabayas.co.uk,formbook malware distribution via javascript
+2026-12-09,domain,ts3hub.xyz,formbook malware distribution via javascript
+2026-12-09,domain,vqrfhs.asia,formbook malware distribution via javascript
+2026-12-09,domain,yukiosdo.site,formbook malware distribution via javascript
+2026-12-09,domain,yvaruna.tech,formbook malware distribution via javascript
+2026-12-09,email address,esme@iweslie.com,formbook malware distribution via javascript
+2026-12-09,hash,34af54029bcfd5816626458d4f879b0d,formbook malware distribution via javascript
+2026-12-09,hash,364d03c256534af191273d3b129f3d3802cfdbe67803f450d5849b0685b9ecfc,formbook malware distribution via javascript
+2026-12-09,hash,582bf7128fa04124b9599e43be1cfb7a648809141f3c70e2653941c8f0fe0bee,formbook malware distribution via javascript
+2026-12-09,hash,7b77111189873a832b78fe1638ae7e01,formbook malware distribution via javascript
+2026-12-09,hash,b02d90a605f164ee3ba516ecdbb7f46ba6a9de8a,formbook malware distribution via javascript
+2026-12-09,hash,db59adba290330eca4aa381697b6a374e5d470d4,formbook malware distribution via javascript
+2026-12-10,email address,cinepolis_theaters@vps-13667.onecom-cloud.one,metamorfo malware distribution via hta
+2026-12-10,email address,supplychain_lat@vps-13669.onecom-cloud.one,metamorfo malware distribution via hta
+2026-12-10,email address,trademarketing_pro@vps-13669.onecom-cloud.one,metamorfo malware distribution via hta
+2026-12-10,hash,5c78e5412fb30b67517425e2135aab34,metamorfo malware distribution via hta
+2026-12-10,hash,5d58f50eaadf1a71dda9c1a0649b4301a12d994d,metamorfo malware distribution via hta
+2026-12-10,hash,894bbf3df00368377bf1679e66b7ba1004247f23eb67a302914cc3918143cfe8,metamorfo malware distribution via hta
+2026-12-10,url,http://118.139.167.145,metamorfo malware distribution via hta
+2026-12-10,url,http://118.139.167.145:8080:8080/agent/register,metamorfo malware distribution via hta
+2026-12-10,url,http://31.153.66.148.host.secureserver.net/,metamorfo malware distribution via hta
+2026-12-10,url,https://227.88.74.97.host.secureserver.net/,metamorfo malware distribution via hta
+2026-12-10,url,https://227.88.74.97.host.secureserver.net/l/facturafel/,metamorfo malware distribution via hta
+2026-12-10,url,https://fel.bilkon.com/,metamorfo malware distribution via hta
+2026-12-10,url,https://github.com/users/mSelf-dev-doido/projects/1,metamorfo malware distribution via hta
