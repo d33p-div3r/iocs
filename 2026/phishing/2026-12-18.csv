@@ -1,0 +1,257 @@
+date,ioc_type,ioc,description
+2026-12-14,email address,robertwilson45wehw@outlook.com,credential phishing
+2026-12-14,ip address,52.103.11.16,credential phishing
+2026-12-12,email address,cinepolis_theaters@vps-13667.onecom-cloud.one,metamorfo malware distribution via hta
+2026-12-12,email address,comprobantes@efacturacion.com,grandoreiro malware distribution via pdf
+2026-12-12,email address,supplychain_lat@vps-13669.onecom-cloud.one,metamorfo malware distribution via hta
+2026-12-12,email address,trademarketing_pro@vps-13669.onecom-cloud.one,metamorfo malware distribution via hta
+2026-12-12,hash,5c78e5412fb30b67517425e2135aab34,metamorfo malware distribution via hta
+2026-12-12,hash,5d58f50eaadf1a71dda9c1a0649b4301a12d994d,metamorfo malware distribution via hta
+2026-12-12,hash,894bbf3df00368377bf1679e66b7ba1004247f23eb67a302914cc3918143cfe8,metamorfo malware distribution via hta
+2026-12-12,url,http://118.139.167.145,metamorfo malware distribution via hta
+2026-12-12,url,http://118.139.167.145:8080:8080/agent/register,metamorfo malware distribution via hta
+2026-12-12,url,http://16.145.229.236,grandoreiro malware distribution via pdf
+2026-12-12,url,http://31.153.66.148.host.secureserver.net/,metamorfo malware distribution via hta
+2026-12-12,url,https://227.88.74.97.host.secureserver.net/,metamorfo malware distribution via hta
+2026-12-12,url,https://227.88.74.97.host.secureserver.net/l/facturafel/,metamorfo malware distribution via hta
+2026-12-12,url,https://229.89.74.97.host.secureserver.net/,grandoreiro malware distribution via pdf
+2026-12-12,url,https://dns.google:443/resolve?name=stuart.unusualperson.com,grandoreiro malware distribution via pdf
+2026-12-12,url,https://fel.bilkon.com/,metamorfo malware distribution via hta
+2026-12-12,url,https://github.com/users/mSelf-dev-doido/projects/1,metamorfo malware distribution via hta
+2026-12-13,domain,52.103.xxx.xxx,phishing/malware campaign using social engineering
+2026-12-13,domain,net.webclient,venomrat malware distribution via scheduled task
+2026-12-13,email address,ada.luettgen912978@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,email address,cameron46222751@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,email address,casimer96125919@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,email address,demarco.hartmann1990@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,email address,demond.brakus31990@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,email address,forrest_reinger54115126@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,email address,no-reply@bookilos.net,venomrat malware distribution via scheduled task
+2026-12-13,email address,no-reply@emkt.bookilos.net,venomrat malware distribution via scheduled task
+2026-12-13,email address,pierre.blanda32482653@outlook.com,phishing/malware campaign using social engineering
+2026-12-13,hash,7ed6ef5c80e623d87b815e563d2ed45e,venomrat malware distribution via scheduled task
+2026-12-13,hash,80386e4f80eeabbc4ab9ff475584e01a770b68b65cc8ae9d30f1dd9d24f81e9a,venomrat malware distribution via scheduled task
+2026-12-13,hash,b8059534c918c4d9e8460cd16eda21f2,venomrat malware distribution via scheduled task
+2026-12-13,hash,f11f7606e8c6dda9c3622a3c8ec593b869723f9c1b0e89f0a2ddd0588a55b077,venomrat malware distribution via scheduled task
+2026-12-13,ip address,18.221.57.183,venomrat malware distribution via scheduled task
+2026-12-13,ip address,2.8.0.1,venomrat malware distribution via scheduled task
+2026-12-13,url,http://dert.outbankl.com/accounts/204364/messages/1/clicks/44205/1?envelope_id=1,venomrat malware distribution via scheduled task
+2026-12-13,url,https://ditgorfs.fit,venomrat malware distribution via scheduled task
+2026-12-13,url,https://ditgorfs.fit/cim.png,venomrat malware distribution via scheduled task
+2026-12-13,url,https://ditgorfs.fit/cim.png&#x27;,venomrat malware distribution via scheduled task
+2026-12-13,url,https://emktlw.com.br/accounts/204361/messages/3/clicks/329/5?envelope_id=3,venomrat malware distribution via scheduled task
+2026-12-14,domain,prewin.biz,phishing/malware campaign using social engineering
+2026-12-14,email address,emiko@2idollove.jp,phishing/malware campaign using social engineering
+2026-12-14,email address,hamada.s@aracefan2.jp,phishing/malware campaign using social engineering
+2026-12-14,email address,humboldt@2wanwan.jp,phishing/malware campaign using social engineering
+2026-12-14,email address,igarashi.k@2wanwan.jp,phishing/malware campaign using social engineering
+2026-12-14,email address,juwavzgsmzl@tic.tpk.toppan.co.jp,phishing/malware campaign using social engineering
+2026-12-14,email address,mykag5145@2nyanya.jp,phishing/malware campaign using social engineering
+2026-12-14,email address,shoichi.maita@jokefan2.jp,phishing/malware campaign using social engineering
+2026-12-14,url,https://winpolis.biz/sign-up,phishing/malware campaign using social engineering
+2026-12-14,url,https://winpolis.biz/sw.js,phishing/malware campaign using social engineering
+2026-12-15,domain,docucentral-searchsecured-acess.workers.dev,phishing/malware campaign using device code phishing
+2026-12-15,domain,organizationname.tld,phishing/malware campaign using device code phishing
+2026-12-15,domain,shannon-stirling.workers.dev,phishing/malware campaign using device code phishing
+2026-12-15,domain,user.name,phishing/malware campaign using device code phishing
+2026-12-15,email address,adobesign@adobesign.com,phishing/malware campaign using device code phishing
+2026-12-15,email address,billing@protiviti.team,phishing/malware campaign using social engineering
+2026-12-15,email address,mail@execmallbox.com,phishing/malware campaign using social engineering
+2026-12-15,email address,no-reply@flood.cshuazi.com,phishing/malware campaign using geofencing
+2026-12-15,email address,no-reply@font.cshuazi.com,phishing/malware campaign using geofencing
+2026-12-15,email address,no-reply@hawk.cshuazi.com,phishing/malware campaign using geofencing
+2026-12-15,email address,no-reply@kiss.cshuazi.com,phishing/malware campaign using geofencing
+2026-12-15,email address,no-reply@wool.cshuazi.com,phishing/malware campaign using geofencing
+2026-12-15,email address,senakassegne@oliboukou.com,phishing/malware campaign using social engineering
+2026-12-15,email address,yvonne@due-protiviti.com,phishing/malware campaign using social engineering
+2026-12-15,hash,2928166dfbcd6f3a43a6fe4589c225e0e4048e2c37c73a0ad0b6138895b3073f,phishing/malware campaign using geofencing
+2026-12-15,ip address,95.133.230.105,phishing/malware campaign using device code phishing
+2026-12-15,url,https://adobedocumention.shannon-stirling.workers.dev/,phishing/malware campaign using device code phishing
+2026-12-15,url,https://alialitao.com/subscribe/confirm/dwpj,phishing/malware campaign using geofencing
+2026-12-15,url,https://aviatrorsgame.com/sp/,phishing/malware campaign using geofencing
+2026-12-15,url,https://cshuazi.com/article/ityd,phishing/malware campaign using geofencing
+2026-12-15,url,https://cshuazi.com/auth/callback/olmk,phishing/malware campaign using geofencing
+2026-12-15,url,https://cshuazi.com/auth/zaok/token,phishing/malware campaign using geofencing
+2026-12-15,url,https://cshuazi.com/brand/bsty,phishing/malware campaign using geofencing
+2026-12-15,url,https://cshuazi.com/newsletter/click/roft,phishing/malware campaign using geofencing
+2026-12-15,url,https://dc-ewspyrlv.docucentral-searchsecured-acess.workers.dev/,phishing/malware campaign using device code phishing
+2026-12-15,url,https://doushahuwai.com/oauth/authorize/qlvy,phishing/malware campaign using geofencing
+2026-12-15,url,https://dsionsoft.com/subscribe/confirm/jwza,phishing/malware campaign using geofencing
+2026-12-15,url,https://financialreport.shannon-stirling.workers.dev/,phishing/malware campaign using device code phishing
+2026-12-15,url,https://fnpkyen2uouvt78.s3.ap-northeast-1.amazonaws.com/Digital.apk,phishing/malware campaign using geofencing
+2026-12-15,url,"https://microsoft.com/devicelogin,",phishing/malware campaign using device code phishing
+2026-12-15,url,https://oqxoajglfml6wkuzh3wdf6lfh40cpium.lambda-url.ap-northeast-1.on.aws/Digital,phishing/malware campaign using geofencing
+2026-12-15,url,https://panel.pricelistdepohouse.click/api/init_device_flow,phishing/malware campaign using device code phishing
+2026-12-15,url,https://panel.pricelistdepohouse.click/api/lure/track,phishing/malware campaign using device code phishing
+2026-12-15,url,https://panel.pricelistdepohouse.click/api/poll_token?flow_id=uZE8r635TRaVgndjWg88wApu6c0ODWnJtCIs6k2mc0M&template_key=adobe,phishing/malware campaign using device code phishing
+2026-12-15,url,https://redbudsustin.com/sp/,phishing/malware campaign using geofencing
+2026-12-15,url,https://sites.google.com/sdamechanicals.com/actionrequired/home,phishing/malware campaign using device code phishing
+2026-12-15,url,https://sites.google.com/sdamechanicals.com/documentation99006/home,phishing/malware campaign using device code phishing
+2026-12-15,url,https://sites.google.com/sdamechanicals.com/project-aggreement/home,phishing/malware campaign using device code phishing
+2026-12-15,url,https://wodekejishu.com/subscribe/confirm/dakz,phishing/malware campaign using geofencing
+2026-12-15,url,https://wukuaiba.com/subscribe/confirm/wpca,phishing/malware campaign using geofencing
+2026-12-16,domain,basecamp.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,bizpulse.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,blognest.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,blogwise.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,bytewave.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,bytezone.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,cloudlink.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,cloudwise.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,commercely.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,continue.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,datatide.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,devopshop.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,devscape.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,mediaflow.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,mediaforge.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,mediaplex.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,minhelse-no.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,organizationname.tld,"phishing/malware campaign, technique unspecified"
+2026-12-16,domain,pixelcloud.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,pixeldrip.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,pixelrise.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,postcloud.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,presslink.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,pressroom.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,resdmc.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,resdme00.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,reserve-s-secu-num.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,reviewhub.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,worldnet.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,domain,worldscape.vu,screenconnect malware distribution via suspected ai content
+2026-12-16,email address,curls@curls.sjdysz.com,phishing/malware campaign using geofencing
+2026-12-16,email address,fares@fares.zhihgd.com,phishing/malware campaign using geofencing
+2026-12-16,email address,keys@keys.sjdysz.com,phishing/malware campaign using geofencing
+2026-12-16,email address,lens@lens.zhihgd.com,phishing/malware campaign using geofencing
+2026-12-16,email address,lime@lime.sjdysz.com,phishing/malware campaign using geofencing
+2026-12-16,email address,mugs@mugs.yxftmy.com,phishing/malware campaign using geofencing
+2026-12-16,email address,price@price.zhihgd.com,phishing/malware campaign using geofencing
+2026-12-16,email address,quickbooks@notification.intuit.com,screenconnect malware distribution via suspected ai content
+2026-12-16,hash,309cc8503ad2e2eaeda501f3186221e54de255646a72daa694559e4ece192e52,phishing/malware campaign using geofencing
+2026-12-16,hash,316b34f47a1e5e16bdae0f03076c4f70a647121b4a265ff6b4a6d484fe0a83df,screenconnect malware distribution via suspected ai content
+2026-12-16,hash,845520f27537df18d99f72635417c3bed300669dde172dfb6758237b9d0c2719,screenconnect malware distribution via suspected ai content
+2026-12-16,url,https://adobe-icu.s3.us-east-2.amazonaws.com/5145251.jpg,screenconnect malware distribution via suspected ai content
+2026-12-16,url,https://bhttly.com/subscribe/confirm/hfpcn,phishing/malware campaign using geofencing
+2026-12-16,url,https://btpljx.com/subscribe/confirm/qhjzu,phishing/malware campaign using geofencing
+2026-12-16,url,https://czccwj.com/newsletter/click/pwhsy,phishing/malware campaign using geofencing
+2026-12-16,url,https://decredzbrasil.com/,phishing/malware campaign using geofencing
+2026-12-16,url,https://firebasestorage.googleapis.com/v0/b/sugar-afabf.firebasestorage.app/o/cPwebmail.s.html?alt=media&token=30e6091f-0fe6-4947-9b01-c3a7b6acc644#,"phishing/malware campaign, technique unspecified"
+2026-12-16,url,https://firebasestorage.googleapis.com/v0/b/sugar-afabf.firebasestorage.app/o/webc.html?alt=media&token=dadda4e8-7e82-421c-994a-88059f512c5e#,"phishing/malware campaign, technique unspecified"
+2026-12-16,url,https://gdgwgyl.com/subscribe/confirm/fjjjz,phishing/malware campaign using geofencing
+2026-12-16,url,https://gdyjgl.com/subscribe/confirm/czrfp,phishing/malware campaign using geofencing
+2026-12-16,url,https://gzhycj.com/subscribe/confirm/gmffzx,phishing/malware campaign using geofencing
+2026-12-16,url,https://gzsgln.com/subscribe/confirm/gvzzu,phishing/malware campaign using geofencing
+2026-12-16,url,https://hhddmz.com/subscribe/confirm/qdxzd,phishing/malware campaign using geofencing
+2026-12-16,url,https://jhbjgs.com/newsletter/click/itvph,phishing/malware campaign using geofencing
+2026-12-16,url,https://lzszyddc.com/subscribe/confirm/kdfqga,phishing/malware campaign using geofencing
+2026-12-16,url,https://qdyzkj.com/newsletter/click/bdggza,phishing/malware campaign using geofencing
+2026-12-16,url,https://qrtzi0e15ndv.s3.ap-northeast-3.amazonaws.com/7NOW.apk,phishing/malware campaign using geofencing
+2026-12-16,url,https://rqhheoe2iw5ppth3vjuk2glrdq0gptys.lambda-url.ap-northeast-3.on.aws/7NOW,phishing/malware campaign using geofencing
+2026-12-16,url,https://sh001.webhostbox.net:2096/,"phishing/malware campaign, technique unspecified"
+2026-12-16,url,https://sjdysz.com/subscribe/confirm/ieexhy,phishing/malware campaign using geofencing
+2026-12-16,url,https://submit-form.com/UdQJL63CK,"phishing/malware campaign, technique unspecified"
+2026-12-16,url,https://tdrhjkcy.com/subscribe/confirm/sffdfk,phishing/malware campaign using geofencing
+2026-12-16,url,https://ticsani.screenconnect.com/Bin/ScreenConnect.ClientSetup.exe?e=Access&y=Guest&c=Internal&c=notice&c=us&c=&c=&c=&c=&c=,screenconnect malware distribution via suspected ai content
+2026-12-16,url,https://worldscape.vu/Agreement%20Notification/adobe_acrobat_reader.html,screenconnect malware distribution via suspected ai content
+2026-12-16,url,https://yxftmy.com/subscribe/confirm/noqvee,phishing/malware campaign using geofencing
+2026-12-16,url,https://zgxhlhh.com/subscribe/confirm/vjumcw,phishing/malware campaign using geofencing
+2026-12-16,url,https://zhihgd.com/newsletter/click/ypibqq,phishing/malware campaign using geofencing
+2026-12-17,email address,fevlv@fevlv.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,fevlv@fevlv.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,lbxuc@lbxuc.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,lbxuc@lbxuc.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,mqcgq@mqcgq.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,mqcgq@mqcgq.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,noreply@7cfgn8.societegenerale-secureacces.org,phishing/malware campaign using captcha
+2026-12-17,email address,noreply@ay91bh.societegenerale-secureacces.org,phishing/malware campaign using captcha
+2026-12-17,email address,noreply@hbehn0.societegenerale-secureacces.org,phishing/malware campaign using captcha
+2026-12-17,email address,noreply@kpkgsm.societegenerale-secureacces.org,phishing/malware campaign using captcha
+2026-12-17,email address,noreply@wjpc4f.societegenerale-secureacces.org,phishing/malware campaign using captcha
+2026-12-17,email address,noreply@xjoe24.societegenerale-secureacces.org,phishing/malware campaign using captcha
+2026-12-17,email address,sdzqd@sdzqd.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,sdzqd@sdzqd.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,uoazz@uoazz.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,email address,uoazz@uoazz.neuralcomputeros.com,phishing/malware campaign using geofencing
+2026-12-17,hash,7a739dfd767d37f780188e8e19c2af17e3f8b6485111fe96bc9c77a391d7a363,phishing/malware campaign using geofencing
+2026-12-17,hash,7a739dfd767d37f780188e8e19c2af17e3f8b6485111fe96bc9c77a391d7a363,phishing/malware campaign using geofencing
+2026-12-17,url,https://075018.com/9P6SXvQfAK.kitakyushu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://075018.com/9P6SXvQfAK.kitakyushu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://3m82-a1.com/0nmy0xTbqK.matsuyama.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://3m82-a1.com/0nmy0xTbqK.matsuyama.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://610bullockdrive.com/JLPwPd7ZC4.auction,phishing/malware campaign using geofencing
+2026-12-17,url,https://610bullockdrive.com/JLPwPd7ZC4.auction,phishing/malware campaign using geofencing
+2026-12-17,url,https://am66772.com/TbpegvY6Jn.aomori.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://am66772.com/TbpegvY6Jn.aomori.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo,phishing/malware campaign using geofencing
+2026-12-17,url,https://ayacqz3l5rzfcouwtsl7aixgba0ujtkn.lambda-url.ap-northeast-1.on.aws/kenpo,phishing/malware campaign using geofencing
+2026-12-17,url,https://cbeaneaan.com/7OxMsKos9F.ed.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://cbeaneaan.com/7OxMsKos9F.ed.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://changjinglu88888.com/CjSD6fdzUX.niigata-city.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://changjinglu88888.com/CjSD6fdzUX.niigata-city.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://cocoaemirro.com/Pmj5GEC9o2.takamatsu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://cocoaemirro.com/Pmj5GEC9o2.takamatsu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://dolecurtas1.com/SubkBEPNTx.utsunomiya.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://dolecurtas1.com/SubkBEPNTx.utsunomiya.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://dolemcurr.com/wnGLzInb9L.kurashiki.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://dolemcurr.com/wnGLzInb9L.kurashiki.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://dolremirro.com/Fp8S0uQtmx.hiroshima.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://dolremirro.com/Fp8S0uQtmx.hiroshima.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://hnyljzjgcz.com/eJzpHUrCAM.funabashi.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://hnyljzjgcz.com/eJzpHUrCAM.funabashi.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://ksyuju.com/CPKgLwtEMe.kagawa.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://ksyuju.com/CPKgLwtEMe.kagawa.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lespinerdepe.com/JSmX8zpGJV.kitakyushu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lespinerdepe.com/JSmX8zpGJV.kitakyushu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lespintomat.com/AXp5AhWDmw.hokkaido.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lespintomat.com/AXp5AhWDmw.hokkaido.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lettsodecur.com/aAlVFmhbvc.nagasaki.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lettsodecur.com/aAlVFmhbvc.nagasaki.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://lettubatooran.com/Wj13rbBBS5.yokohama.com,phishing/malware campaign using geofencing
+2026-12-17,url,https://lettubatooran.com/Wj13rbBBS5.yokohama.com,phishing/malware campaign using geofencing
+2026-12-17,url,https://ninanesrandfar.com/main.html,phishing/malware campaign using geofencing
+2026-12-17,url,https://ninanesrandfar.com/main.html,phishing/malware campaign using geofencing
+2026-12-17,url,https://ntqccj.com/sOQstUlSsP.funabashi.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://ntqccj.com/sOQstUlSsP.funabashi.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://panasonic-lc.com/OEIrSCqkav.higashiosaka.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://panasonic-lc.com/OEIrSCqkav.higashiosaka.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://progeliance-sogecash.connectservices.online,phishing/malware campaign using captcha
+2026-12-17,url,https://progeliance-sogecash.connectservices.online/cb1oxh-h4kx3g-ftven-aivsnvi-bj9r11/,phishing/malware campaign using captcha
+2026-12-17,url,https://qxjnz.com/pLbY3Bv3gT.nishinomiya.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://qxjnz.com/pLbY3Bv3gT.nishinomiya.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://sghbgs.com/JTqztgcESs.kurashiki.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://sghbgs.com/JTqztgcESs.kurashiki.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://shufengly.com/Arpc7ziCdK.yokohama.com,phishing/malware campaign using geofencing
+2026-12-17,url,https://shufengly.com/Arpc7ziCdK.yokohama.com,phishing/malware campaign using geofencing
+2026-12-17,url,https://stomatoda.com/JzrP7V5GlN.higashiosaka.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://stomatoda.com/JzrP7V5GlN.higashiosaka.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://whxuyankj.com/9pDpliibXE.ed.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://whxuyankj.com/9pDpliibXE.ed.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://wstun.com/DQrdjjMYbV.kanagawa.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://wstun.com/DQrdjjMYbV.kanagawa.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://www.progeliance-sogecash.app/pro/auth/post.php,phishing/malware campaign using captcha
+2026-12-17,url,https://www.progeliance-sogecash.app/pro/panel/api.php,phishing/malware campaign using captcha
+2026-12-17,url,https://xuvpgsbvvosf19vw.s3.ap-northeast-1.amazonaws.com/kenpo.apk,phishing/malware campaign using geofencing
+2026-12-17,url,https://xuvpgsbvvosf19vw.s3.ap-northeast-1.amazonaws.com/kenpo.apk,phishing/malware campaign using geofencing
+2026-12-17,url,https://yxhlzy.com/lcuBZdLb9r.yamanashi.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://yxhlzy.com/lcuBZdLb9r.yamanashi.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://zhongmingshuntong.com/FvYWPDH7Hs.hamamatsu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://zhongmingshuntong.com/FvYWPDH7Hs.hamamatsu.jp,phishing/malware campaign using geofencing
+2026-12-17,url,https://zhulongwangxiao.com/0YAaHrhHtC.yokohama.com,phishing/malware campaign using geofencing
+2026-12-17,url,https://zhulongwangxiao.com/0YAaHrhHtC.yokohama.com,phishing/malware campaign using geofencing
+2026-12-18,email address,noreply@awrni.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@carte.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@cauwi.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@cle.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@nauri.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@personnelles.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@suivi.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@vea.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@weno.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,email address,noreply@winnor.secure-conditionsgenerales.org,phishing/malware campaign using captcha
+2026-12-18,url,https://creditmutuel.cartedesclespersonnelles.pro,phishing/malware campaign using captcha
+2026-12-18,url,https://creditmutuel.cartedesclespersonnelles.pro/d4dhu-x420ms9-q4m1u2v/,phishing/malware campaign using captcha
+2026-12-18,url,https://www.clespersonnelles.app/creditmutuel/auth/login.php,phishing/malware campaign using captcha
+2026-12-18,url,https://www.clespersonnelles.app/creditmutuel/auth/post.php,phishing/malware campaign using captcha
+2026-12-18,url,https://www.clespersonnelles.app/creditmutuel/panel/fetch.php,phishing/malware campaign using captcha
+2026-12-18,url,https://www.clespersonnelles.app/creditmutuel/panel/update_statu.php,phishing/malware campaign using captcha
